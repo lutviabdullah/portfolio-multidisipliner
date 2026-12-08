@@ -1,0 +1,67 @@
+[
+  {
+    "timestamp": "2026-12-08T09:32:56.858Z",
+    "syncHash": "e7091f604538ef90",
+    "totalPages": 18,
+    "totalEmbeds": 96,
+    "totalImages": 43,
+    "changed": false,
+    "summary": "Up to date — no changes detected on Google Sites",
+    "addedPages": [],
+    "updatedPages": [],
+    "removedPages": [],
+    "durationMs": 6076
+  },
+  {
+    "timestamp": "2026-12-08T08:02:57.962Z",
+    "syncHash": "e7091f604538ef90",
+    "totalPages": 18,
+    "totalEmbeds": 96,
+    "totalImages": 43,
+    "changed": false,
+    "summary": "Up to date — no changes detected on Google Sites",
+    "addedPages": [],
+    "updatedPages": [],
+    "removedPages": [],
+    "durationMs": 4367
+  },
+  {
+    "timestamp": "2026-12-08T07:37:32.514Z",
+    "syncHash": "e7091f604538ef90",
+    "totalPages": 18,
+    "totalEmbeds": 96,
+    "totalImages": 43,
+    "changed": false,
+    "summary": "Up to date — no changes detected on Google Sites",
+    "addedPages": [],
+    "updatedPages": [],
+    "removedPages": [],
+    "durationMs": 3878
+  },
+  {
+    "timestamp": "2026-12-08T07:36:40.970Z",
+    "syncHash": "e7091f604538ef90",
+    "totalPages": 18,
+    "totalEmbeds": 96,
+    "totalImages": 43,
+    "changed": false,
+    "summary": "Up to date — no changes detected on Google Sites",
+    "addedPages": [],
+    "updatedPages": [],
+    "removedPages": [],
+    "durationMs": 3828
+  },
+  {
+    "timestamp": "2026-12-08T07:33:36.038Z",
+    "syncHash": "e7091f604538ef90",
+    "totalPages": 18,
+    "totalEmbeds": 96,
+    "totalImages": 43,
+    "changed": true,
+    "summary": "Initial sync completed",
+    "addedPages": [],
+    "updatedPages": [],
+    "removedPages": [],
+    "durationMs": 4011
+  }
+]

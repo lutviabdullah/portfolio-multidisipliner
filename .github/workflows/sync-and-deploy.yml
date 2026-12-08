@@ -1,0 +1,72 @@
+name: Auto-Sync Google Sites & Deploy Portfolio
+
+on:
+  schedule:
+    # Runs automatically every 30 minutes to mirror Google Sites updates
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [google-sites-updated]
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: portfolio-sync-deploy
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      - name: Crawl & Sync from Google Sites
+        env:
+          GOOGLE_SITES_URL: https://sites.google.com/view/lutviabdullah
+          AUTO_TRANSLATE: 'false'
+        run: npm run sync
+
+      - name: Commit updated portfolio data if Google Sites changed
+        id: commit_check
+        run: |
+          git config user.name "Portfolio Auto-Sync Bot"
+          git config user.email "actions@github.com"
+          git add public/data/portfolio-data.json public/data/sync-history.json public/assets/synced
+          if git diff --staged --quiet; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "No changes detected on Google Sites."
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            git commit -m "chore(sync): auto-sync updates from Google Sites [skip ci]"
+            git push
+          fi
+
+      - name: Setup GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static portfolio artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './public'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
