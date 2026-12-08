@@ -130,12 +130,12 @@ const server = http.createServer(async (req, res) => {
 
   // API: Trigger immediate live sync
   if (pathname === '/api/sync' && (req.method === 'POST' || req.method === 'GET')) {
-    if (SYNC_SECRET) {
-      const auth = req.headers.authorization || '';
-      const token = reqUrl.searchParams.get('secret') || auth.replace(/^Bearer\s+/i, '');
-      if (token !== SYNC_SECRET) {
-        return sendJson(res, 401, { ok: false, error: 'Invalid sync secret' });
-      }
+    if (!SYNC_SECRET) {
+      return sendJson(res, 503, { ok: false, error: 'Sync endpoint is disabled' });
+    }
+    const auth = req.headers.authorization || '';
+    if (auth !== `Bearer ${SYNC_SECRET}`) {
+      return sendJson(res, 401, { ok: false, error: 'Unauthorized' });
     }
     try {
       const result = await performSync('manual-trigger');
