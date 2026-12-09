@@ -1,4 +1,4 @@
-name: Auto-Sync Google Sites & Deploy Portfolio
+name: Auto-Sync Google Sites Portfolio
 
 on:
   schedule:
@@ -7,24 +7,17 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: [google-sites-updated]
-  push:
-    branches: [main]
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: portfolio-sync-deploy
   cancel-in-progress: false
 
 jobs:
-  sync-and-deploy:
+  sync-portfolio:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -58,15 +51,3 @@ jobs:
             git commit -m "chore(sync): auto-sync updates from Google Sites [skip ci]"
             git push
           fi
-
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload static portfolio artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: './public'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
