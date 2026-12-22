@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-22T15:43:13.792Z",
+    "syncHash": "e7091f604538ef90",
+    "totalPages": 18,
+    "totalEmbeds": 96,
+    "totalImages": 43,
+    "changed": false,
+    "summary": "Up to date — no changes detected on Google Sites",
+    "addedPages": [],
+    "updatedPages": [],
+    "removedPages": [],
+    "durationMs": 7077
+  },
+  {
     "timestamp": "2026-12-22T07:52:53.850Z",
     "syncHash": "e7091f604538ef90",
     "totalPages": 18,
@@ -635,18 +648,5 @@
     "updatedPages": [],
     "removedPages": [],
     "durationMs": 3828
-  },
-  {
-    "timestamp": "2026-12-08T07:33:36.038Z",
-    "syncHash": "e7091f604538ef90",
-    "totalPages": 18,
-    "totalEmbeds": 96,
-    "totalImages": 43,
-    "changed": true,
-    "summary": "Initial sync completed",
-    "addedPages": [],
-    "updatedPages": [],
-    "removedPages": [],
-    "durationMs": 4011
   }
 ]
