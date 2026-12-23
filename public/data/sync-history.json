@@ -1,5 +1,18 @@
 [
   {
+    "timestamp": "2026-12-23T16:26:42.348Z",
+    "syncHash": "e7091f604538ef90",
+    "totalPages": 18,
+    "totalEmbeds": 96,
+    "totalImages": 43,
+    "changed": false,
+    "summary": "Up to date — no changes detected on Google Sites",
+    "addedPages": [],
+    "updatedPages": [],
+    "removedPages": [],
+    "durationMs": 6512
+  },
+  {
     "timestamp": "2026-12-23T08:35:53.389Z",
     "syncHash": "e7091f604538ef90",
     "totalPages": 18,
@@ -635,18 +648,5 @@
     "updatedPages": [],
     "removedPages": [],
     "durationMs": 4206
-  },
-  {
-    "timestamp": "2026-12-08T09:32:56.858Z",
-    "syncHash": "e7091f604538ef90",
-    "totalPages": 18,
-    "totalEmbeds": 96,
-    "totalImages": 43,
-    "changed": false,
-    "summary": "Up to date — no changes detected on Google Sites",
-    "addedPages": [],
-    "updatedPages": [],
-    "removedPages": [],
-    "durationMs": 6076
   }
 ]
