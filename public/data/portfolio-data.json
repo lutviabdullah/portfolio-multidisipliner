@@ -1,20 +1,22 @@
 {
   "meta": {
     "sourceUrl": "https://sites.google.com/view/lutviabdullah",
-    "syncedAt": "2026-12-23T16:26:42.348Z",
-    "durationMs": 6512,
-    "syncHash": "e7091f604538ef90",
-    "totalPages": 18,
-    "totalEmbeds": 96,
-    "totalUniqueCatalogItems": 95,
+    "syncedAt": "2026-12-23T21:28:54.911Z",
+    "durationMs": 5058,
+    "syncHash": "fcc0f29bd461cae2",
+    "totalPages": 19,
+    "totalEmbeds": 97,
+    "totalUniqueCatalogItems": 96,
     "totalImages": 43,
-    "totalLinks": 36,
+    "totalLinks": 38,
     "diff": {
-      "changed": false,
-      "addedPages": [],
+      "changed": true,
+      "addedPages": [
+        "cognitive-neuroscience"
+      ],
       "removedPages": [],
       "updatedPages": [],
-      "summary": "Up to date — no changes detected on Google Sites"
+      "summary": "Synced changes: +1 new page(s)"
     }
   },
   "socialLinks": [
@@ -178,6 +180,16 @@
       "category": "data-ai",
       "url": "https://sites.google.com/view/lutviabdullah/data-science-business-analytics",
       "embedCount": 11,
+      "imageCount": 0
+    },
+    {
+      "slug": "cognitive-neuroscience",
+      "label": "Cognitive & Neuroscience",
+      "title": "Cognitive Science & Neuroscience",
+      "parentSlug": null,
+      "category": "projects",
+      "url": "https://sites.google.com/view/lutviabdullah/cognitive-neuroscience",
+      "embedCount": 1,
       "imageCount": 0
     },
     {
@@ -1196,6 +1208,20 @@
     },
     {
       "type": "drive",
+      "id": "1rzumskIgWjnI2g0ePEX00CWheZo705Ny",
+      "title": "dementia all plots",
+      "rawLabel": "Drive, dementia_all_plots.pdf",
+      "fileType": "pdf",
+      "previewUrl": "https://drive.google.com/file/d/1rzumskIgWjnI2g0ePEX00CWheZo705Ny/preview",
+      "openUrl": "https://drive.google.com/file/d/1rzumskIgWjnI2g0ePEX00CWheZo705Ny/view?usp=sharing",
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1rzumskIgWjnI2g0ePEX00CWheZo705Ny&sz=w900",
+      "downloadUrl": "https://drive.google.com/uc?id=1rzumskIgWjnI2g0ePEX00CWheZo705Ny&export=download",
+      "pageSlug": "cognitive-neuroscience",
+      "pageTitle": "Cognitive & Neuroscience",
+      "category": "projects"
+    },
+    {
+      "type": "drive",
       "id": "1YZJUeJppG0V3L1wNIf2PWeRbVWJzw-A6",
       "title": "Dengan melibatkan si Kecil dalam memilih menu makanan, bisa jadi salah satu upaya untuk menumbuhkan rasa tanggung jawab juga loh ke si Kecil!Gimana caranya ya Coba dengerin penjelasannya ka @lutviabd yuk!",
       "rawLabel": "Drive, Dengan melibatkan si Kecil dalam memilih menu makanan, bisa jadi salah satu upaya untuk menumbuhkan rasa tanggung jawab juga loh ke si Kecil!Gimana caranya ya Coba dengerin penjelasannya ka @lutviabd yuk!.mp4",
@@ -1581,7 +1607,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/home",
       "parentSlug": null,
       "category": "home",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQe6pGr0ME4RcypK5ycNBuDE3ANwKrFy0CJ2W1xHol9leOOO8z_NXsNfbh2A5_o1pE0qE7_K40kTGcSsK4k2lv3rNKtk_gcW08fV68nz9lhchs_1jhhSq86QYrhYx2uruqeGsAhTUehctcjSQNKElpp5b8jbzYKlXszp9r6R6BmgytP3QVMianVy76TO=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQezSR-kv9Mo1bsOyoMvyg4k8oRs_m7NIFFAkeHF0bdL0yOsjoUI25QcY6r2CHFCoR2cil2Cx21GJNK9q9c09UjWxuZqGNdsiLROlJ8cgkGlUKMo2vVMUiaV9F_bA3mxvs6HUWln80KPWxXkBGvU2tDjh88ODxiIcoPgAnuzpudEeru112NenLRYgaPA=w16383",
       "sections": [
         {
           "index": 1,
@@ -1603,7 +1629,7 @@
           "images": [
             {
               "src": "./assets/synced/home-01.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcqNgPCIZhtneXIPa4CQYa_MKWf9yem_TM5EbsEqVTBrPO5y_UETmy4JkGqy-6c6VwfHn22-O1O6hjqcF9eYudJ9ocwr7iVuNMqdXGX2zdpWcPCxtQcPUhEhgi7UP0PurV1OXt_VAFkigHVUTvsbw-CrF2NKQ0zwko6t0g0qf4viyInai5wGdoPBPjr2G7q25UtpWIiYSasWpdEfdqrlL7uUaRn4B5RAvMifE8u=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfuMxyPfCmO8YtudAy4T54IK_6x02hDYQcx0W0vqNx6m46k0w_DTZ5_YWpAm_0a20-jSK-BWZGpL6RDYp-l93AMKREQ02O1Yzobc-BB_txBWvL20rW_fjzsm-KowG2Hi_yhYyFi3EvuyC8dPiLqhA9bCa4kdQyYuUq17iPgscK6kPn26nCOlCfcYm2Txwezg-vJPnDA5d-4CS_jIi3GejbH6n6QYgaG_qZ6StHT=w1280",
               "alt": "Home visual",
               "caption": ""
             }
@@ -1685,7 +1711,7 @@
           "images": [
             {
               "src": "./assets/synced/home-02.png",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe5Ulsl4zo9YP1JJTXSz6x1fo4FH6nHd-0AOSyP0lQ-iEukC0a4ST2kxDxszDR5MBW45J3s8HwqM8LWs7APOPXVTaM6N124WtIL5Znq3HmfxHDXYoDjBsG_wx684fhGvsBXCYjUzD25Rfr9AdBfe6TInhlLaIbqSaL3NG0haV9I5MaALmvSNpfoVbaJg29uzVcNq9wmhU8sjutamRzB5ru_I48J8kb-IuVArzoF=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQda0qTiqnTK0T4Ld4Zsk-WyOcUEKsRUA2_fpP8XTtXEG1zfbu1-j6-OlHXuroSHANi3CzWJgnpxtBAS_2kqJ4QDV0S2z6osvDQyRzsYHcfbXRH5tAgPmM50tWtE_sWEI7W_4Yh6vKR-OiVwXHSv5xnh1mSHo5KqcZQ6XDLZo9I2ymUOohUPhSks-XMNzgSGQuEGfYJxSXIcG1p8XDgX0bYssEterwsYhD_EXzfL=w1280",
               "alt": "Home visual",
               "caption": ""
             }
@@ -1727,13 +1753,13 @@
           "images": [
             {
               "src": "./assets/synced/home-03.png",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfB2uPr4xEh4qNbOiwVeNqCAHeiYrJjBjb1al6V_2K3a5Svragmg52euD-gY9iP96_ux5zaV38qRSC_GhGM34VzOTPhMLByazG0fYGKLCyMAY3d8gDWXo72s6ovppMO6CAw4OqOKlymfY539SDDhKaI39HDHdegIiQMZflVSUsIZ4yD9lBSPO4ho7dhINUTtKtudiIsqHMAh8DCM9xhC6wgg2QCFOy82ViIXVuq4zg=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfZEs1Xd_AuHXNDFJsMOcYLPJx5G_sSpSoZaLhVkiduRoyBh8U3Ec1vX093Lg6-jmxX88U8jKdxnEnfw---9PrlBSXkQ7Q5LcoRFOF_yNLqYm3tXWO0T-gRQJQQgcia7XLEXz8EvtTiXmrqqbgcsR6iMsppc5-SBacVzV76yt-NLO_cuNHWBAjbr-sur2YyHJ4K46sfFi7A0smULAz1QGklIz_YCXlXDQnxF_muhEg=w1280",
               "alt": "Home visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/home-04.png",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcEfDK6rUrQH7pwqg9bttbf1m7cm-Hr7dnb_sP82qyhGCCUpT9hYjy1Q05-gLVbbIWDdMnbQ9wB3rBh4B5pdzFbuuQr7rGcYfIEkSzF-WNrOj3kCxWCQs8xSpJ8hM_jflyjoW0tzanV4bnWkx0Ee34Ezdo1Yax1cT_nYw62y3Lbl9ygPT8Qe9XooZH9DJjSvY7ELiTy3nzoFIgpuna9JSydks1mxl7MyyXjt7Y2pr8=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdsOpSHCRzxWO2W25NMy5doCngc8yaM6tode_mbRv9j5z0jtMeBX1sB8HJ5Ho38QCnDiWtkTMzp2J3Noxxe2ATSyIwTGy2cwVqisgDS39Je2DriRfiS6bMiutp3pcpL5PO4fMvezLGMdN2E5AUaEY9EceWO-bZxYciS7bk7N47sg49JI5906HIJbx5KTBFLeLtmRwrl3bThDQfNQijcWB5WecWpjOM_dYlK9pR_wes=w1280",
               "alt": "Home visual",
               "caption": ""
             }
@@ -1832,25 +1858,25 @@
       "images": [
         {
           "src": "./assets/synced/home-01.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcqNgPCIZhtneXIPa4CQYa_MKWf9yem_TM5EbsEqVTBrPO5y_UETmy4JkGqy-6c6VwfHn22-O1O6hjqcF9eYudJ9ocwr7iVuNMqdXGX2zdpWcPCxtQcPUhEhgi7UP0PurV1OXt_VAFkigHVUTvsbw-CrF2NKQ0zwko6t0g0qf4viyInai5wGdoPBPjr2G7q25UtpWIiYSasWpdEfdqrlL7uUaRn4B5RAvMifE8u=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfuMxyPfCmO8YtudAy4T54IK_6x02hDYQcx0W0vqNx6m46k0w_DTZ5_YWpAm_0a20-jSK-BWZGpL6RDYp-l93AMKREQ02O1Yzobc-BB_txBWvL20rW_fjzsm-KowG2Hi_yhYyFi3EvuyC8dPiLqhA9bCa4kdQyYuUq17iPgscK6kPn26nCOlCfcYm2Txwezg-vJPnDA5d-4CS_jIi3GejbH6n6QYgaG_qZ6StHT=w1280",
           "alt": "Home visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/home-02.png",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe5Ulsl4zo9YP1JJTXSz6x1fo4FH6nHd-0AOSyP0lQ-iEukC0a4ST2kxDxszDR5MBW45J3s8HwqM8LWs7APOPXVTaM6N124WtIL5Znq3HmfxHDXYoDjBsG_wx684fhGvsBXCYjUzD25Rfr9AdBfe6TInhlLaIbqSaL3NG0haV9I5MaALmvSNpfoVbaJg29uzVcNq9wmhU8sjutamRzB5ru_I48J8kb-IuVArzoF=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQda0qTiqnTK0T4Ld4Zsk-WyOcUEKsRUA2_fpP8XTtXEG1zfbu1-j6-OlHXuroSHANi3CzWJgnpxtBAS_2kqJ4QDV0S2z6osvDQyRzsYHcfbXRH5tAgPmM50tWtE_sWEI7W_4Yh6vKR-OiVwXHSv5xnh1mSHo5KqcZQ6XDLZo9I2ymUOohUPhSks-XMNzgSGQuEGfYJxSXIcG1p8XDgX0bYssEterwsYhD_EXzfL=w1280",
           "alt": "Home visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/home-03.png",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfB2uPr4xEh4qNbOiwVeNqCAHeiYrJjBjb1al6V_2K3a5Svragmg52euD-gY9iP96_ux5zaV38qRSC_GhGM34VzOTPhMLByazG0fYGKLCyMAY3d8gDWXo72s6ovppMO6CAw4OqOKlymfY539SDDhKaI39HDHdegIiQMZflVSUsIZ4yD9lBSPO4ho7dhINUTtKtudiIsqHMAh8DCM9xhC6wgg2QCFOy82ViIXVuq4zg=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfZEs1Xd_AuHXNDFJsMOcYLPJx5G_sSpSoZaLhVkiduRoyBh8U3Ec1vX093Lg6-jmxX88U8jKdxnEnfw---9PrlBSXkQ7Q5LcoRFOF_yNLqYm3tXWO0T-gRQJQQgcia7XLEXz8EvtTiXmrqqbgcsR6iMsppc5-SBacVzV76yt-NLO_cuNHWBAjbr-sur2YyHJ4K46sfFi7A0smULAz1QGklIz_YCXlXDQnxF_muhEg=w1280",
           "alt": "Home visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/home-04.png",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcEfDK6rUrQH7pwqg9bttbf1m7cm-Hr7dnb_sP82qyhGCCUpT9hYjy1Q05-gLVbbIWDdMnbQ9wB3rBh4B5pdzFbuuQr7rGcYfIEkSzF-WNrOj3kCxWCQs8xSpJ8hM_jflyjoW0tzanV4bnWkx0Ee34Ezdo1Yax1cT_nYw62y3Lbl9ygPT8Qe9XooZH9DJjSvY7ELiTy3nzoFIgpuna9JSydks1mxl7MyyXjt7Y2pr8=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdsOpSHCRzxWO2W25NMy5doCngc8yaM6tode_mbRv9j5z0jtMeBX1sB8HJ5Ho38QCnDiWtkTMzp2J3Noxxe2ATSyIwTGy2cwVqisgDS39Je2DriRfiS6bMiutp3pcpL5PO4fMvezLGMdN2E5AUaEY9EceWO-bZxYciS7bk7N47sg49JI5906HIJbx5KTBFLeLtmRwrl3bThDQfNQijcWB5WecWpjOM_dYlK9pR_wes=w1280",
           "alt": "Home visual",
           "caption": ""
         }
@@ -1886,7 +1912,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/about",
       "parentSlug": null,
       "category": "about",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQftLftV7KSqUpewGgw9JXLknNEtwRfgJMX5B_YBlbvJS5iuTJt0cFnnuNwg95-73AyQLMSy36V1XraXjMywnuVnDPnsxX7W-w7AW5rlvbzoD19CCNPFeQGZYhD1c08QWMChgQxuV3630-3MFTenZfcfXlqut1yNqgCUT5a3ESKEuux_uwmyzQcb5hI5ZZo=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQe2ZWcv-UxhlnjTnXstf-OCOiOtV9Z0TL5LEREWouZdAXM0QChDKfl0IviQum6lBumzfQQfBu7nniOLQnDEiyV_hEu9_tOB2kaukEUG9-ZpsJjse7xHrdboEn8zCyXsLpZ_ICGaS8ewZ8wRjhr7ZY_ussposF273H3frfdcIw87xnFmJRYrKZiWrSIPqZc=w16383",
       "sections": [
         {
           "index": 1,
@@ -1897,19 +1923,19 @@
           "images": [
             {
               "src": "./assets/synced/about-01.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeSu8K7xxUR93c0CnbXq10QEb-dx7QBIeqymhoo7yzLRZPGjplQda2XjJNCvURvrjrwAE73_eK9q8DA-KQPShWo_OL60pEtFfr4Q9m51fSDNJZWecPSe7jTc4vjkGSxgwKNjCduYTvUw08nFfIo-obdvFuyTBx8n8k9-N9R3ka8ZGyJJzsCsiMn0ZkSSSIPgTsujoHM1kLW9qLqs5KcEauRPLtVjG_6Us74L8z_=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcZhLRBNflhXqkMf6CR9AuYI_n07rHRAf3io2LsVknd-YSsvpmzfGXfF7Vqn9JkTq6uUbeqTkOt3tLlVs8PTLt_Z0n88cDuPUt4nOF2FTSe_s4dbgrLXnNodg9dymMSCcLQsyCrPmnhCcKv2-3KDegTNrznSZ6hCjJUJeI4sr6c9tuFna1uGEnjbKkePtQvMIR05aHl9o2OW-U-4YsB_bKHo6L9PCmyc_oIrJcA=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-02.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcB0t4oZtVKQvi14xlqUVDv1zK3RHrlZnPK9DpCOCjjgHTOjhEApGC2bHEfZByK5rQqe6HRX4DJoBzR-YPA0NZG6VihN2MUmWGcCN30BJRi6soErqXKANFXkWZF0GpLuOywrhNJ3-le4d27SEcTWXKYKltHitUhoA1wZRsgtV4q7eQPmdTDDFuWifzGmAR2zk9_ls_88bIGagPA6x35S14_xeXGX-HOtetkglCN=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdnEsymRqISbQkGWu5RBbnrjvBM6YAtGKR_ojkJflUcuRhSyTCWmJwO3etjJE5zjE7gy4GOGKt2bxvz9S1TcBg5NfzX6awnKBvKJnquaotH-cDvfavZ32tK8SzS6htvhwbdZ9E45yS4fUdynPMitdHQ0WgXIcxHSgP3XRtWRT3hTfeo6eZ19JcJCu9A-e5WKkJlYP5MKUeNl6KyjLcnrh5T0becTz51g-ky6i5z=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-03.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQex6tWuyLKYBoWuUvNgLGBFXco0r-ot6VBzIIJUmXAl_rA2XRC3T9ocqn522U37DuoZDItcWRiBnNjgLFXm9krnj729NVZvHPoVW8DVZXgimi3UMQCM04RYyv62bZAbAecCncBjIpwHsmkS2Siv9-ZE2ga7RgEc8yMZTQ5CK-gkNhpMJgdHPX4-MHA1tBwJ7gk5YRroM9EcrdHv_HhYqXh7me4eEUgZluWtOiqx=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeaWoXZl0ePmG5dH4j1VonsCQTsUD3fk8fen1Or0pWUIFr1gZ7A5jEA_IvxCwZbFJXJD_tn97RGjJvthspBskic8ZAsrVMkWG5ALsfs9WuWAkBRqICCLFURtLY35N0G3xs6OIIrBtcxNqfabGnNldt5bVvZa4rCx7bopvej41hhdwmqACwWZAc8UG9ttfRc8pnEc1rF-lzfIBXB8O4zUbJ_ZFqqxBvy_v5DJJox=w1280",
               "alt": "About visual",
               "caption": ""
             }
@@ -1990,25 +2016,25 @@
           "images": [
             {
               "src": "./assets/synced/about-04.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfhGAeZN2Jee2qFPFxVJaPPzR3fEQlz-b7Lx1PBfJsIJkJZ0nWlJE0uCUJ-xH08lmxOmEBS0SYTo1OyYcjbZaCc4MuaJECadjHl6iuNzFWEpSHu8wKCnSPfUWKXWTfVLkQTHuqZSwDuwy5uCUldvd8E49t_jmNtdv4p3VwEt-mG1QDlEGUGna_UWWhqnoHa-xXfZlQzJMJC3JIOMRe5yOuKjkz1wgpSrmHm_Jvm3EY=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeZiMvC8Ic-UhD0tTP8488Ruc_tVB_o3eb6RPTmfmHAcn5uwMjYFr6fRqy8wX1Qxu-MLAvzDRNlmwlw3SSkpoXnUxxv1wnEtQUYj59BHK9DFXd3PyUixB58jYQ2clBAkk4KUp5tzTBbEUbkkWXQ_WmS7SGy5j-LecU8KAikKij23OJAVCTqkTra_fmcrGSf8wg3W1F3G-2keSBUJlTjcEPImusBBvsz8Qn41tHfLa8=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-05.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcTCGUUlfFu0FFKni0xOWQ3XNsVHf6vhPXwRD4y6tSa2zLqVnE2S94qjW7vUMCHN7r0bUHKebbRZVTp4KRuEEtjqisV5pgF4o-kQv6_F9q-JNDOk-KyXaex2s7YtB034VxyMiZ44FOAGQNe4h0kKy_80pnd_eT_dnV0_PG6a-UXR1SZfYu_PXsDuhTbPUc=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfkHjgEkT2-lYpJSoxzsm4iJFMHjjrvXuMGea4OlEXKbNahmeCAhcIauLtnm74t2klvEgreTWLYfcXQtwBuffbnpWWfpnGSjTezXAI2YaenrgbOyYjV3eAzcqJp1S__w_48XW6vIjqq1QL9Lw1jK3y9n7xOSo0cvNct5H6YRyQoXxqECIpNksMbl9ScsBI=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-06.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQezbrVyZXpWr3tth33tNQVHPb0J1mmWUKL7cpInkaRuHB3C27azvE211ENDLh4UKmorhbYov8gL3Mufxvk_nds3zfZ4ydH7L491NT2c58-0i4GtqygdsrnxCJ7M5B-6MZxL8UHA1D6f8jd4V6qUYtQ3YqzyPdVjZ7XT8hJ-spR6X3hWPm3Vjl5Fz-Hw8nY=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfUN4_pudLZ_WZmGunrOr3WPDUYp45vFS5alQFL983WGcdh2VNXOmUla2KAwJe8hbcMhbvLSrrUUU8uawuQuv5K6SxdFzj-mkH8T3-5aRpwyLpbHv2sSKBnBF-osIILd2OidHJyig7VlQMP3JMy0CNZqKHf10n8peN_ZwSHp2r1gbzc1NU1sdtjyyC1z9I=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-07.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQc9fZnGEG38RmSWjkUKN_L31oo9dPwKJ7hRTXL83yNTacvRyEA50hWPR5AHQCDgGklkmwze4DyMay0huuQeOyL2amK-6sTTugYZ8Cn1CkYHf3C5Ue7rnx13aeeTocL4NMxwWJmERssPv6WgKUSRk56cmvyx4vt0jzBDLllSRwX54DXu2swwHzx9Gub-=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQd7hSgP3QJ3wzuXZUgA3OtrxPOczdA0ts4sNZP_ServO6fDym_ga9h5Y1KP6d_x5fw6oKAgszJcZc97Vkc2DcuFzwihoL4XpWAZ4NGH_1MROHb1rF04zaPuHagwJIBCEqX2xA-EDFqovtU50XV-KAbEqmcfueSueSENRNHkDNESIIwgVriV_xDBXJ_L=w1280",
               "alt": "About visual",
               "caption": ""
             }
@@ -2024,25 +2050,25 @@
           "images": [
             {
               "src": "./assets/synced/about-08.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfJPVIYRROoI39s2VX4Zx00OErgKslpIZdNXXX5ddmxmfXEQzR5vbjaUQbj-YQ4uV0EObpk9PxozTepuJIkyWnT9xekln9U_NN2kMUCzyY3OQpvcYTkO2f-W3SSej6P1ba3zKr79okM0sqruIwbHEVA-57TezFeeHHr93Lo-E3bWAHOKeB-0_RZtp6KF0GjMurOPtaAqvP7Hm4-Bzup2_Y98VgHpdu7yaA4ZIYUz8w=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfl5s7x6LaEaIjmXK01O8VxUgQeD2WsrlG2oK-cMT84job9iV7nQGjZP7RetewuIc2Uh53kxFJpo8TeRC2ZjhVIynzdfyf3CFrRmJLFaeQBkfP8AADW2jGCCDAuj2Lq2mlL3owEngakhcWdkXtjjYQlxfmljKPZSm2iB821WxfLPhXPJZY5fBpWrHBbT3VAuArzRk0SCkani0WcW09rryRzyoywzyKC_-WK7sn7Vgo=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-09.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfCsKCAlZIcBI1bK5XZ-Zq7MhfY79f48pcU4vxknF9vg25WDgmuxOSYZAYO2Z5qLOgqkq6h_UWDcNQY-lpIPDxecQ5WVN2ngWVJ4vN9x-wZQSOq4d6teL9XcG_Z0KrQfe9hZDfaiCgyHiN3vmqSRYvEdcTfn9PhkL425Iu5u6vV3Khceho5_RDBkxDSZiE=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdoi8YXTGsXT6q_dkNKyuEdug_mLA6ZDnGPBPuAvhx8XS3QkM_FNByjM2Mdfn5PlJqUPkbrNKWpkrH7jbmDqgpK7dyUF_ggASkVFvS7P3LeF8Wk0JkfHroI6LuFt5mX_ieqJHOu_oAH4mv3ETKj-ZPWEzJbT9HP-9pO7Zogrmrw50w0iWTEM-fV_vdN5fQ=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-10.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdbLm8EcP7PquVja6BevW3vUkP9EcEIaZR9Ut_6H3KzTRAMaMg7MvPlG5FpvMA2hu4wEs4-PbHf00NW8bUKdlCLrmpJuEEJKJ77EkG4CSV0EPPtrNMFCk8AcsT2D5OKVbe59N7lx5947Z5q5M7cE8DnxoHdcXW8q6IDFa3PmWpz-GWkvee2jI_yzWscurI=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQce6B0y1mmKsRRK9228jPaps9VsOTKl3qq8QyGNS48u4N62maG8mh0cu-oQHsO9z8HaO-X1iS4CxAqAaS12-EofaT-nHPZjhUai-VGJgJhgmd0j6hbsR6cgzHdw2Bsr43yWyw71zCjI1W3-H-fX8PGYAjxfxVJAwzOGDMvN1eqDQPhGGVD9DOIde7l8Oro=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-11.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcaRDjpXwbywdXc7QFHX_NBG-OlyEYV26yrJu7Yr0u0jDvvqT8sFFr1Pf0XQ4UJgKqAKfy4-tVSfVUyRI2PIkOQH_swnNoNkWIv8WNhNUrArKOCe05SJN4aqyMlSgQQL1oxqDJ6OHC83wB42LOna1XeKo9qrE2dhuxs8PNxLVHgK2pwTThZHGfxR29FMWDlgf6y0Am5B7KInzsjwGeZlDf9xK5pvQ0H9fuFyRpd_2o=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdn6z17ZU6lCldSmtkQQ-AZd_pMkcuvIKEIPfQQMDsk7b1RhY3exiz_zv9FvGLF3p65YjdQKi7DOc6m5cRYt58qzmBbugud5_xOx0Zies10BITmNnMTIboachSIw_KPICATGUEHJDjyi-gym4CYSuaug5efk_FPsOq7GpYrLPbGduaqebI9-8NsPAjGyEiZ9Xm7nx8-Z6ofpIjuikuKxjeWqlRM9Fg1Spk9n4S36fs=w1280",
               "alt": "About visual",
               "caption": ""
             }
@@ -2074,13 +2100,13 @@
           "images": [
             {
               "src": "./assets/synced/about-12.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdsgvyYGZ4J85cnm5K47jl0ol1il6i37VQirIA1fziye8Hp05EcKzPz6SJ8F06S-_6YBD3BQP-MK-o5dhzUyBXeJ1z-HwumhZkLmoHv6FrY3-577zVtrTGDqyPRetN6jytwe9UuwnmWVI88l0XhwNeL2Qq0ugc-WGUH47FkkgoRUV162gUIPB-_7PSSke7255ob8Cfj3nd3LL9VcVP323NsJpr6Zd40jWKVXTzt=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeKe86Vw8S6mGtjBdwJhqILEbWgdeScmJYGeNR87ZAiDuoQSdTNAFva85HLOVqYLeH6B-GgUlGGi6t4A0KxKii63FFEj5p39pknr42m3aDdBi0gtNkL6KYkDbcp0gbmIG5novl-yXf-OiCoqaL1Gbwq2jAqCP8-KyMw4ArCxa4rbMPbPcADEOhHcnIx0RTkPmc8RqUUcylI9-0nH571XwvpWJZn7xMxRafsUWp1=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-13.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeZYdBuoXTABLFhvwLs0Zv-wZlhlV3KMjI1RFpAw5EdkGeBs1ElbnAfaPX_BxU7BfCpgu4evKpqCDvIRmHBLB-b5u_1k4FdNmPk-mktDUdzA5ZJKCtwrRj2mZGtk6DzjvSwsiAgRTuFW9oQa7Gdy9vVcWM7pD9k6dw4FhFt_RwEu71Jv4wXSn7gqXbH2fL1jratv8hEJm3GpI7iAxKrFY8eL-pHXnvEI8VakCF1lSQ=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdLwdy_-eg40I1NAxs9sw95YaOF9Vmg8m8ZlT4MC73u3qIf8neXDpQChZMom1p0p8I5JsJYgXsePDNiMjm2ds3Qv2axec0ko8sBF5jeJDgVXDBTI9zRaZFzAcpWh5_VojPIh7npkzChmL6StwQkIRktuEMdtgQJLqQsd3aLG5zIwkgO3Y7rdXYdjYjduWRDbkCGE52VKAlbgN-pW1xNJAYJz71FBEcJ6ZzoBSBw95E=w1280",
               "alt": "About visual",
               "caption": ""
             }
@@ -2101,25 +2127,25 @@
           "images": [
             {
               "src": "./assets/synced/about-14.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdYzY1p6hv266DIDLH519HLl0lf-gGRqGgu1yFW5yVyV1rNPqphJJ0DGqCTSEAca-qg1HRUzaxTXMy3jyHHHChkorAx1qpRmchIEdFBSRWhgXys0oZd3GU85K6exdBH1XqDXI--gt74IDDT4lD_01nFiSPl5kLEGvCnQJ9vsPLLWGIluAfBp8TtMeWU=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeLCbIoDPIg8Zogrg57eZpM4IELLtHGmJYnIJ_Eg2H1qCm3KJQD2NsnOLfJ5QV0XE0V4INbOznp9JJzYgFlyWacg-hR13EdDlmA6oW-64CWKVUTcFfSlogfPZN-wupq3jAvXhP00bZ5exJrB_RMt4nNMes1JXRw5aAOv-PFQ3-MwVDhTbAiXeLBtcJu=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-15.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfJW76oIwE4rQzfaxra4Qj8-7RidAob7wlaINiijYL77YO6pj0dbQ4tpqxLar1tzM5p5qN4ERf882qKvD8mgWK8qKho8qNQjwiGUJmjHBnladItlsV2iK4D62lK1D8fN8wKxGnjt6_QJHA_tn4oXl9Uk3aEDIcdoGyX8JmsgpTjQ5TeRFg0DzleKuaZg02MYCo_fkfNUbNjZ3GLOSxoAN4u5e5mDpJnygrmpTvU=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQegbWi-iAlsX3SZTF8b6D5Zi3cryOem89H-wwM6lDepm915kV34kAIgSmImCVtDan4MMxdZXc5oKfXGlny8nyB0T0-vgcWFqQuWAMQMabEncKVpItHykAmCARLNxiJ0y-4nDXWhs99oZyZXYjODwusD4r86gVjThs6xmGL4dICZZLXPGlFPaCdTzhbxmb-Sc8bTbhKO98WuCNheBUC6mAzgzdDyIcrNFZDNd7p5=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-16.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcwY00iRxHHw3FyKg2TqaYzegQcPvCaly3NVWV3K5PQzv4lY9zNNDf4qWnxDJVjDwpqx3fuQ5XUIJh96i_uVqOxfMRV-_qgyLXrvsSbhWMbFVWa_9FYYUQgFLsk84Iei1W46OIUn98RUE2D7RjVV099LIhci5gzi3mzyXG2jWYQPDyFt2dkGuJO7GBXluRjQKO_e7QQyVnM70Hq5MOHkudbHgeEcImZVwyJEuOggDk=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdr22uwkA0JHkiKnwf5-IvueZrt8Md4ynaoxzBQWzdNH5dB0KhOluqBHF6lIYdoU9qKNB5MOyoUGC0JBmuz1bWit9RoR5ShoWEJk_iBe50s_eeiKQV50LxVad41CY-pMMDZlgsa4uV3mqtTgMHx1aArTjqHjchsfDJL_2s4IDV4SmHtRyduQe62IN1MMyH5cerTZ_c8T8-cTxTtQYfP1uOS6r8Y9iQKfX04xGDK758=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-17.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfb8i7jLpncxRGqhtsB12Av27CW0p93g021tsA65IsUCbIovdVQa0XrC1shNMDAYiwckvBhoabor86KgJNdNDyLmnEIiNSGC2EKwJ2mSC1IhkjAOfK8nomMPvXAbzHTwBwi913ACay_IJSqbvGgUQNhkCT4LmcMTYbe1irbNw8lpe30M-bujjIPp9hd8Nq5ieMyXyLNt4ytFtyJkxNFtGU9KkYCM63Ml2ncJiqtIwg=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfp2BpXNa4s3y6ImNwA1JGywlF4rqodWcPVJfY6ZP3dIg9Rm992vkzxWoW_6yfAjitLaauNv2H0QCHqbkIy3-jekmVdR6FKVBGkO2TA3QHbYf8JjliUW1dERmJcsgWMWUuEE6_XzOgVF-eLUWf_xarzDCatROJK87yle1ow2e7jldM0qK05dMTLKhYtcVeEdJrw7caOCBRkT2jnam7h9gywPFlsvTH2HA6aP7pCnsk=w1280",
               "alt": "About visual",
               "caption": ""
             }
@@ -2154,19 +2180,19 @@
           "images": [
             {
               "src": "./assets/synced/about-18.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQffe-R6FtI0Kp6v5I2asZ6AO2iN3V1WOAoxWXRRZ3bdevs2vaxvHwIwlTMavOnDEjUMQTjmQlS7sVoI34zdZHkNMRIKw4S3HTWBhBb8j8dYXRWICwbMtFAHlMvjyj9Oxfy7hkAA-D8_oWhefHe9Br3p0DKvpA7ByjHKMXULjj8aVUnbeBNft2CrH8_BdKYMSR8JyFomy-LUIjrrxwq7xsLgz6cP67_hFxhdCzi1oW4=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe0tiBTb_z6WOKe_Mqq_B1snBhosVi6HPJjlKC_Ql3kJH9GT9rD3kYC-BmfbA3PatmFh863yTUJJlOGoP-odjTz6mx1v0Bt7VRVYFz4Pp7atzPe5sRBdJUuIJAxphddZ18YLHvj99tn1YC19TN2jn5LLyBYRIXFWhCHVEkR4dgBP1fYuNL7nHCUxgNIcajisnmGjlXD0fm8UGxhmwy4OuMVf6bcJI-gL68XExSpjHg=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-19.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdmtuua7Ym5rmCmtHnWCVtAO5ej30MgGn7Mu4-Mzu1XAaYNknFKtJ1NUQa_dW2erAskxEU8a1DEe6pnvN22Ino10hFKSEW6w_dyLo5PjjSc7vBQHjTDC8SwcaBsXcBphragqwS_gNuLMe6Gum_MW-ygiNhC7Ra4WWS5GEc8oIHWOjX6jUxbulCfraD751ByiUFNaKvuWQMuIqmTiphZY9cyqPBdl4y3zqR4okXxuCY=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeYrh66vgiahPdr5bCQP5trVXGywzHHvdq3V82XwWrhgTAA6nMWu4vPx3OxbMOUv89hR3TfVAtKqe7wHLXy7yod2xv9x_G6kJ8DiXuRhcEgHm2QcOWqrqbNjMcdbGJgc0REl5SNR4P_mudYwOfJvzdGsqW5yWVsDwbeAZI_xCqvMGqSxE3jOD_amGmR8X41eBPWhPtlTCiXVfsVCWDiLNbrjDmDnaehqSfmWA0vM8s=w1280",
               "alt": "About visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/about-20.png",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQejm8Q6-KTAHYtm1bHbX8qkjJwdqadcs7UK94p1ChH8FWqsdv9Chn5AF8gyFgizjq4MNWHQtt3XCaNE0-OzHO-oWF8OKOMYbTOopuVF34uALF31RHifte2ZLo0qmKrXTSAUfg1kRDvxBs3RmHj2P6rMDYqvD8iQEOu1ME7eRSSwCacBq2loMp4EHDcnbmEvZbBvmtJ-DEHMLmoogp4yOUzB0KqGsxN9JUTGSokh=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe5TZaT-M6H4SfuxMf5BvPGBIm4UM8wkMqRoRUoY1Z0S6_QTjTPujHyuT8iAGlJ1uwB2a-TkwE6SgvVEijA_39TTA5niK_Y-MSpqmrSTlr4eCya2r4EpxYxy1sPAjzIUySppn3-40HAqgSLyT_bGjKIV5LGbKtpgf2FJXwHKf6EOFBBTUN8QMD7MDOx5F0X8IeygdFjnsdq2OoIOj0ADRiEH7UNHgT7Hi4nwov-=w1280",
               "alt": "About visual",
               "caption": ""
             }
@@ -2192,121 +2218,121 @@
       "images": [
         {
           "src": "./assets/synced/about-01.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeSu8K7xxUR93c0CnbXq10QEb-dx7QBIeqymhoo7yzLRZPGjplQda2XjJNCvURvrjrwAE73_eK9q8DA-KQPShWo_OL60pEtFfr4Q9m51fSDNJZWecPSe7jTc4vjkGSxgwKNjCduYTvUw08nFfIo-obdvFuyTBx8n8k9-N9R3ka8ZGyJJzsCsiMn0ZkSSSIPgTsujoHM1kLW9qLqs5KcEauRPLtVjG_6Us74L8z_=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcZhLRBNflhXqkMf6CR9AuYI_n07rHRAf3io2LsVknd-YSsvpmzfGXfF7Vqn9JkTq6uUbeqTkOt3tLlVs8PTLt_Z0n88cDuPUt4nOF2FTSe_s4dbgrLXnNodg9dymMSCcLQsyCrPmnhCcKv2-3KDegTNrznSZ6hCjJUJeI4sr6c9tuFna1uGEnjbKkePtQvMIR05aHl9o2OW-U-4YsB_bKHo6L9PCmyc_oIrJcA=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-02.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcB0t4oZtVKQvi14xlqUVDv1zK3RHrlZnPK9DpCOCjjgHTOjhEApGC2bHEfZByK5rQqe6HRX4DJoBzR-YPA0NZG6VihN2MUmWGcCN30BJRi6soErqXKANFXkWZF0GpLuOywrhNJ3-le4d27SEcTWXKYKltHitUhoA1wZRsgtV4q7eQPmdTDDFuWifzGmAR2zk9_ls_88bIGagPA6x35S14_xeXGX-HOtetkglCN=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdnEsymRqISbQkGWu5RBbnrjvBM6YAtGKR_ojkJflUcuRhSyTCWmJwO3etjJE5zjE7gy4GOGKt2bxvz9S1TcBg5NfzX6awnKBvKJnquaotH-cDvfavZ32tK8SzS6htvhwbdZ9E45yS4fUdynPMitdHQ0WgXIcxHSgP3XRtWRT3hTfeo6eZ19JcJCu9A-e5WKkJlYP5MKUeNl6KyjLcnrh5T0becTz51g-ky6i5z=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-03.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQex6tWuyLKYBoWuUvNgLGBFXco0r-ot6VBzIIJUmXAl_rA2XRC3T9ocqn522U37DuoZDItcWRiBnNjgLFXm9krnj729NVZvHPoVW8DVZXgimi3UMQCM04RYyv62bZAbAecCncBjIpwHsmkS2Siv9-ZE2ga7RgEc8yMZTQ5CK-gkNhpMJgdHPX4-MHA1tBwJ7gk5YRroM9EcrdHv_HhYqXh7me4eEUgZluWtOiqx=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeaWoXZl0ePmG5dH4j1VonsCQTsUD3fk8fen1Or0pWUIFr1gZ7A5jEA_IvxCwZbFJXJD_tn97RGjJvthspBskic8ZAsrVMkWG5ALsfs9WuWAkBRqICCLFURtLY35N0G3xs6OIIrBtcxNqfabGnNldt5bVvZa4rCx7bopvej41hhdwmqACwWZAc8UG9ttfRc8pnEc1rF-lzfIBXB8O4zUbJ_ZFqqxBvy_v5DJJox=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-04.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfhGAeZN2Jee2qFPFxVJaPPzR3fEQlz-b7Lx1PBfJsIJkJZ0nWlJE0uCUJ-xH08lmxOmEBS0SYTo1OyYcjbZaCc4MuaJECadjHl6iuNzFWEpSHu8wKCnSPfUWKXWTfVLkQTHuqZSwDuwy5uCUldvd8E49t_jmNtdv4p3VwEt-mG1QDlEGUGna_UWWhqnoHa-xXfZlQzJMJC3JIOMRe5yOuKjkz1wgpSrmHm_Jvm3EY=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeZiMvC8Ic-UhD0tTP8488Ruc_tVB_o3eb6RPTmfmHAcn5uwMjYFr6fRqy8wX1Qxu-MLAvzDRNlmwlw3SSkpoXnUxxv1wnEtQUYj59BHK9DFXd3PyUixB58jYQ2clBAkk4KUp5tzTBbEUbkkWXQ_WmS7SGy5j-LecU8KAikKij23OJAVCTqkTra_fmcrGSf8wg3W1F3G-2keSBUJlTjcEPImusBBvsz8Qn41tHfLa8=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-05.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcTCGUUlfFu0FFKni0xOWQ3XNsVHf6vhPXwRD4y6tSa2zLqVnE2S94qjW7vUMCHN7r0bUHKebbRZVTp4KRuEEtjqisV5pgF4o-kQv6_F9q-JNDOk-KyXaex2s7YtB034VxyMiZ44FOAGQNe4h0kKy_80pnd_eT_dnV0_PG6a-UXR1SZfYu_PXsDuhTbPUc=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfkHjgEkT2-lYpJSoxzsm4iJFMHjjrvXuMGea4OlEXKbNahmeCAhcIauLtnm74t2klvEgreTWLYfcXQtwBuffbnpWWfpnGSjTezXAI2YaenrgbOyYjV3eAzcqJp1S__w_48XW6vIjqq1QL9Lw1jK3y9n7xOSo0cvNct5H6YRyQoXxqECIpNksMbl9ScsBI=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-06.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQezbrVyZXpWr3tth33tNQVHPb0J1mmWUKL7cpInkaRuHB3C27azvE211ENDLh4UKmorhbYov8gL3Mufxvk_nds3zfZ4ydH7L491NT2c58-0i4GtqygdsrnxCJ7M5B-6MZxL8UHA1D6f8jd4V6qUYtQ3YqzyPdVjZ7XT8hJ-spR6X3hWPm3Vjl5Fz-Hw8nY=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfUN4_pudLZ_WZmGunrOr3WPDUYp45vFS5alQFL983WGcdh2VNXOmUla2KAwJe8hbcMhbvLSrrUUU8uawuQuv5K6SxdFzj-mkH8T3-5aRpwyLpbHv2sSKBnBF-osIILd2OidHJyig7VlQMP3JMy0CNZqKHf10n8peN_ZwSHp2r1gbzc1NU1sdtjyyC1z9I=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-07.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQc9fZnGEG38RmSWjkUKN_L31oo9dPwKJ7hRTXL83yNTacvRyEA50hWPR5AHQCDgGklkmwze4DyMay0huuQeOyL2amK-6sTTugYZ8Cn1CkYHf3C5Ue7rnx13aeeTocL4NMxwWJmERssPv6WgKUSRk56cmvyx4vt0jzBDLllSRwX54DXu2swwHzx9Gub-=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQd7hSgP3QJ3wzuXZUgA3OtrxPOczdA0ts4sNZP_ServO6fDym_ga9h5Y1KP6d_x5fw6oKAgszJcZc97Vkc2DcuFzwihoL4XpWAZ4NGH_1MROHb1rF04zaPuHagwJIBCEqX2xA-EDFqovtU50XV-KAbEqmcfueSueSENRNHkDNESIIwgVriV_xDBXJ_L=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-08.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfJPVIYRROoI39s2VX4Zx00OErgKslpIZdNXXX5ddmxmfXEQzR5vbjaUQbj-YQ4uV0EObpk9PxozTepuJIkyWnT9xekln9U_NN2kMUCzyY3OQpvcYTkO2f-W3SSej6P1ba3zKr79okM0sqruIwbHEVA-57TezFeeHHr93Lo-E3bWAHOKeB-0_RZtp6KF0GjMurOPtaAqvP7Hm4-Bzup2_Y98VgHpdu7yaA4ZIYUz8w=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfl5s7x6LaEaIjmXK01O8VxUgQeD2WsrlG2oK-cMT84job9iV7nQGjZP7RetewuIc2Uh53kxFJpo8TeRC2ZjhVIynzdfyf3CFrRmJLFaeQBkfP8AADW2jGCCDAuj2Lq2mlL3owEngakhcWdkXtjjYQlxfmljKPZSm2iB821WxfLPhXPJZY5fBpWrHBbT3VAuArzRk0SCkani0WcW09rryRzyoywzyKC_-WK7sn7Vgo=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-09.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfCsKCAlZIcBI1bK5XZ-Zq7MhfY79f48pcU4vxknF9vg25WDgmuxOSYZAYO2Z5qLOgqkq6h_UWDcNQY-lpIPDxecQ5WVN2ngWVJ4vN9x-wZQSOq4d6teL9XcG_Z0KrQfe9hZDfaiCgyHiN3vmqSRYvEdcTfn9PhkL425Iu5u6vV3Khceho5_RDBkxDSZiE=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdoi8YXTGsXT6q_dkNKyuEdug_mLA6ZDnGPBPuAvhx8XS3QkM_FNByjM2Mdfn5PlJqUPkbrNKWpkrH7jbmDqgpK7dyUF_ggASkVFvS7P3LeF8Wk0JkfHroI6LuFt5mX_ieqJHOu_oAH4mv3ETKj-ZPWEzJbT9HP-9pO7Zogrmrw50w0iWTEM-fV_vdN5fQ=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-10.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdbLm8EcP7PquVja6BevW3vUkP9EcEIaZR9Ut_6H3KzTRAMaMg7MvPlG5FpvMA2hu4wEs4-PbHf00NW8bUKdlCLrmpJuEEJKJ77EkG4CSV0EPPtrNMFCk8AcsT2D5OKVbe59N7lx5947Z5q5M7cE8DnxoHdcXW8q6IDFa3PmWpz-GWkvee2jI_yzWscurI=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQce6B0y1mmKsRRK9228jPaps9VsOTKl3qq8QyGNS48u4N62maG8mh0cu-oQHsO9z8HaO-X1iS4CxAqAaS12-EofaT-nHPZjhUai-VGJgJhgmd0j6hbsR6cgzHdw2Bsr43yWyw71zCjI1W3-H-fX8PGYAjxfxVJAwzOGDMvN1eqDQPhGGVD9DOIde7l8Oro=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-11.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcaRDjpXwbywdXc7QFHX_NBG-OlyEYV26yrJu7Yr0u0jDvvqT8sFFr1Pf0XQ4UJgKqAKfy4-tVSfVUyRI2PIkOQH_swnNoNkWIv8WNhNUrArKOCe05SJN4aqyMlSgQQL1oxqDJ6OHC83wB42LOna1XeKo9qrE2dhuxs8PNxLVHgK2pwTThZHGfxR29FMWDlgf6y0Am5B7KInzsjwGeZlDf9xK5pvQ0H9fuFyRpd_2o=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdn6z17ZU6lCldSmtkQQ-AZd_pMkcuvIKEIPfQQMDsk7b1RhY3exiz_zv9FvGLF3p65YjdQKi7DOc6m5cRYt58qzmBbugud5_xOx0Zies10BITmNnMTIboachSIw_KPICATGUEHJDjyi-gym4CYSuaug5efk_FPsOq7GpYrLPbGduaqebI9-8NsPAjGyEiZ9Xm7nx8-Z6ofpIjuikuKxjeWqlRM9Fg1Spk9n4S36fs=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-12.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdsgvyYGZ4J85cnm5K47jl0ol1il6i37VQirIA1fziye8Hp05EcKzPz6SJ8F06S-_6YBD3BQP-MK-o5dhzUyBXeJ1z-HwumhZkLmoHv6FrY3-577zVtrTGDqyPRetN6jytwe9UuwnmWVI88l0XhwNeL2Qq0ugc-WGUH47FkkgoRUV162gUIPB-_7PSSke7255ob8Cfj3nd3LL9VcVP323NsJpr6Zd40jWKVXTzt=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeKe86Vw8S6mGtjBdwJhqILEbWgdeScmJYGeNR87ZAiDuoQSdTNAFva85HLOVqYLeH6B-GgUlGGi6t4A0KxKii63FFEj5p39pknr42m3aDdBi0gtNkL6KYkDbcp0gbmIG5novl-yXf-OiCoqaL1Gbwq2jAqCP8-KyMw4ArCxa4rbMPbPcADEOhHcnIx0RTkPmc8RqUUcylI9-0nH571XwvpWJZn7xMxRafsUWp1=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-13.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeZYdBuoXTABLFhvwLs0Zv-wZlhlV3KMjI1RFpAw5EdkGeBs1ElbnAfaPX_BxU7BfCpgu4evKpqCDvIRmHBLB-b5u_1k4FdNmPk-mktDUdzA5ZJKCtwrRj2mZGtk6DzjvSwsiAgRTuFW9oQa7Gdy9vVcWM7pD9k6dw4FhFt_RwEu71Jv4wXSn7gqXbH2fL1jratv8hEJm3GpI7iAxKrFY8eL-pHXnvEI8VakCF1lSQ=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdLwdy_-eg40I1NAxs9sw95YaOF9Vmg8m8ZlT4MC73u3qIf8neXDpQChZMom1p0p8I5JsJYgXsePDNiMjm2ds3Qv2axec0ko8sBF5jeJDgVXDBTI9zRaZFzAcpWh5_VojPIh7npkzChmL6StwQkIRktuEMdtgQJLqQsd3aLG5zIwkgO3Y7rdXYdjYjduWRDbkCGE52VKAlbgN-pW1xNJAYJz71FBEcJ6ZzoBSBw95E=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-14.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdYzY1p6hv266DIDLH519HLl0lf-gGRqGgu1yFW5yVyV1rNPqphJJ0DGqCTSEAca-qg1HRUzaxTXMy3jyHHHChkorAx1qpRmchIEdFBSRWhgXys0oZd3GU85K6exdBH1XqDXI--gt74IDDT4lD_01nFiSPl5kLEGvCnQJ9vsPLLWGIluAfBp8TtMeWU=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeLCbIoDPIg8Zogrg57eZpM4IELLtHGmJYnIJ_Eg2H1qCm3KJQD2NsnOLfJ5QV0XE0V4INbOznp9JJzYgFlyWacg-hR13EdDlmA6oW-64CWKVUTcFfSlogfPZN-wupq3jAvXhP00bZ5exJrB_RMt4nNMes1JXRw5aAOv-PFQ3-MwVDhTbAiXeLBtcJu=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-15.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfJW76oIwE4rQzfaxra4Qj8-7RidAob7wlaINiijYL77YO6pj0dbQ4tpqxLar1tzM5p5qN4ERf882qKvD8mgWK8qKho8qNQjwiGUJmjHBnladItlsV2iK4D62lK1D8fN8wKxGnjt6_QJHA_tn4oXl9Uk3aEDIcdoGyX8JmsgpTjQ5TeRFg0DzleKuaZg02MYCo_fkfNUbNjZ3GLOSxoAN4u5e5mDpJnygrmpTvU=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQegbWi-iAlsX3SZTF8b6D5Zi3cryOem89H-wwM6lDepm915kV34kAIgSmImCVtDan4MMxdZXc5oKfXGlny8nyB0T0-vgcWFqQuWAMQMabEncKVpItHykAmCARLNxiJ0y-4nDXWhs99oZyZXYjODwusD4r86gVjThs6xmGL4dICZZLXPGlFPaCdTzhbxmb-Sc8bTbhKO98WuCNheBUC6mAzgzdDyIcrNFZDNd7p5=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-16.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcwY00iRxHHw3FyKg2TqaYzegQcPvCaly3NVWV3K5PQzv4lY9zNNDf4qWnxDJVjDwpqx3fuQ5XUIJh96i_uVqOxfMRV-_qgyLXrvsSbhWMbFVWa_9FYYUQgFLsk84Iei1W46OIUn98RUE2D7RjVV099LIhci5gzi3mzyXG2jWYQPDyFt2dkGuJO7GBXluRjQKO_e7QQyVnM70Hq5MOHkudbHgeEcImZVwyJEuOggDk=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdr22uwkA0JHkiKnwf5-IvueZrt8Md4ynaoxzBQWzdNH5dB0KhOluqBHF6lIYdoU9qKNB5MOyoUGC0JBmuz1bWit9RoR5ShoWEJk_iBe50s_eeiKQV50LxVad41CY-pMMDZlgsa4uV3mqtTgMHx1aArTjqHjchsfDJL_2s4IDV4SmHtRyduQe62IN1MMyH5cerTZ_c8T8-cTxTtQYfP1uOS6r8Y9iQKfX04xGDK758=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-17.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfb8i7jLpncxRGqhtsB12Av27CW0p93g021tsA65IsUCbIovdVQa0XrC1shNMDAYiwckvBhoabor86KgJNdNDyLmnEIiNSGC2EKwJ2mSC1IhkjAOfK8nomMPvXAbzHTwBwi913ACay_IJSqbvGgUQNhkCT4LmcMTYbe1irbNw8lpe30M-bujjIPp9hd8Nq5ieMyXyLNt4ytFtyJkxNFtGU9KkYCM63Ml2ncJiqtIwg=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfp2BpXNa4s3y6ImNwA1JGywlF4rqodWcPVJfY6ZP3dIg9Rm992vkzxWoW_6yfAjitLaauNv2H0QCHqbkIy3-jekmVdR6FKVBGkO2TA3QHbYf8JjliUW1dERmJcsgWMWUuEE6_XzOgVF-eLUWf_xarzDCatROJK87yle1ow2e7jldM0qK05dMTLKhYtcVeEdJrw7caOCBRkT2jnam7h9gywPFlsvTH2HA6aP7pCnsk=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-18.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQffe-R6FtI0Kp6v5I2asZ6AO2iN3V1WOAoxWXRRZ3bdevs2vaxvHwIwlTMavOnDEjUMQTjmQlS7sVoI34zdZHkNMRIKw4S3HTWBhBb8j8dYXRWICwbMtFAHlMvjyj9Oxfy7hkAA-D8_oWhefHe9Br3p0DKvpA7ByjHKMXULjj8aVUnbeBNft2CrH8_BdKYMSR8JyFomy-LUIjrrxwq7xsLgz6cP67_hFxhdCzi1oW4=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe0tiBTb_z6WOKe_Mqq_B1snBhosVi6HPJjlKC_Ql3kJH9GT9rD3kYC-BmfbA3PatmFh863yTUJJlOGoP-odjTz6mx1v0Bt7VRVYFz4Pp7atzPe5sRBdJUuIJAxphddZ18YLHvj99tn1YC19TN2jn5LLyBYRIXFWhCHVEkR4dgBP1fYuNL7nHCUxgNIcajisnmGjlXD0fm8UGxhmwy4OuMVf6bcJI-gL68XExSpjHg=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-19.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdmtuua7Ym5rmCmtHnWCVtAO5ej30MgGn7Mu4-Mzu1XAaYNknFKtJ1NUQa_dW2erAskxEU8a1DEe6pnvN22Ino10hFKSEW6w_dyLo5PjjSc7vBQHjTDC8SwcaBsXcBphragqwS_gNuLMe6Gum_MW-ygiNhC7Ra4WWS5GEc8oIHWOjX6jUxbulCfraD751ByiUFNaKvuWQMuIqmTiphZY9cyqPBdl4y3zqR4okXxuCY=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeYrh66vgiahPdr5bCQP5trVXGywzHHvdq3V82XwWrhgTAA6nMWu4vPx3OxbMOUv89hR3TfVAtKqe7wHLXy7yod2xv9x_G6kJ8DiXuRhcEgHm2QcOWqrqbNjMcdbGJgc0REl5SNR4P_mudYwOfJvzdGsqW5yWVsDwbeAZI_xCqvMGqSxE3jOD_amGmR8X41eBPWhPtlTCiXVfsVCWDiLNbrjDmDnaehqSfmWA0vM8s=w1280",
           "alt": "About visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/about-20.png",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQejm8Q6-KTAHYtm1bHbX8qkjJwdqadcs7UK94p1ChH8FWqsdv9Chn5AF8gyFgizjq4MNWHQtt3XCaNE0-OzHO-oWF8OKOMYbTOopuVF34uALF31RHifte2ZLo0qmKrXTSAUfg1kRDvxBs3RmHj2P6rMDYqvD8iQEOu1ME7eRSSwCacBq2loMp4EHDcnbmEvZbBvmtJ-DEHMLmoogp4yOUzB0KqGsxN9JUTGSokh=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe5TZaT-M6H4SfuxMf5BvPGBIm4UM8wkMqRoRUoY1Z0S6_QTjTPujHyuT8iAGlJ1uwB2a-TkwE6SgvVEijA_39TTA5niK_Y-MSpqmrSTlr4eCya2r4EpxYxy1sPAjzIUySppn3-40HAqgSLyT_bGjKIV5LGbKtpgf2FJXwHKf6EOFBBTUN8QMD7MDOx5F0X8IeygdFjnsdq2OoIOj0ADRiEH7UNHgT7Hi4nwov-=w1280",
           "alt": "About visual",
           "caption": ""
         }
@@ -2335,7 +2361,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/policy-brief",
       "parentSlug": null,
       "category": "policy-esg",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfp8t4egLFxtXqAvlqVOjcaeBzuJtY4zTqE_CXlioYMGipK447JOcf_ejw1QYLBl8dW0OBNh7TyeQRwqX4_FkYJtiS-h_vCOPaoDjm3gEGwOfUCYJfsCaT8lSFj-U7zvRoKx3lBBR2e6jR8MvscyNRA1BPog4Jgwhla0p8XSuj6J5H-B-jWOMNUNcq0=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQdvBlanmpMRu8jScZ0D0oqMF4eiFbhaLwe_NcJtfqIYSN68gxVUtUewAZMhOweSyM9GUWqIiBNMWdNC0WdaNNs0-Qh6MEQ3GEEwHNKZccWqV3cTELaynz3jO39_OVjVg4XWWbSfMNVQ85E0dDsvofTgdAozXs0alhZux5QVwopZdMyCKJZ_KKNQxJ2Y=w16383",
       "sections": [
         {
           "index": 1,
@@ -2765,7 +2791,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/curriculum-design",
       "parentSlug": null,
       "category": "policy-esg",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfzmhwMr7jX7g81O4Njo22A6pTOH2MSvuQDC05LVbre0JoX-1O7Pq5owjIAruOBDqmefVlndys-ed3NTSvXMQwtE0ohpn8TMlFp30JeHBQhb6Tqopcew4PN9f7TZ6OEBsH-6k6M4L3Pu33pjfdqXiMBBh_Q3RSAeUdsUUNwoUHDoaSU4oSv7z6FiNmy=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfnlXADM35jamLUD7ajME8hMwQMHpxL0j6feCio1oFItAeqKKwHM-Ay7ZDkmbntdd5nljzRKPkGuBrZljfiyF6lWdwq7jWpZpxmByGIc3qYzxx_WwHFm5SyuOGw9bFSajPeuQdjkPJ_GfS4VHKjs8onEtAM7r2UQJqa_FMr4p9x5cPTep6kVsc09NRw=w16383",
       "sections": [
         {
           "index": 1,
@@ -2834,7 +2860,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/research",
       "parentSlug": null,
       "category": "nutrition-health",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfw05IezsuO3O60TYtgU5GupSbpi9Gv8Rr5Fvl1X6pBH5s2RS49YSdyPMMtGEY7vDDCL5U6RwsHnOBoN11cOHa9ZwSH7Ty2C0jBNnX7E9mODyxkBY7QxtTJaZfgzjNP_RZIakEaQKFrlqrTZEwSf2dEZeM-7Hi5KrT-08-5Xb1S9B3cpH93sfi-Ml2x6TI=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQcIdhulQzbBNSXvpJPNg7K19QaHWk8pwiVPhSQHBYowVyhcVMlUYH3F1CymP6etCJCN6ZhiJGVIvqiudcmh1-T8D79iu5DO9S8NvQYhtfwHNieausLvPQGdLQgCPfd8vr4mGj0lI232mAOxGPXStSt7OSmXn4jXMPPsN9Ej6Wr7U4o14ENBoyHxjDcRODI=w16383",
       "sections": [
         {
           "index": 1,
@@ -3051,7 +3077,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/community",
       "parentSlug": null,
       "category": "community",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQeoXiKx-Rqx2Gy0O-1ZP4fXSENBlNDoqpwWWJkicoH0ZQH1EpHDi0D-NYCdx6-E2Eng42EJVNeOWzA4JoXqqBcSkpSuKGLRs16DafgDk3xyKo3wjtJgoWJT8FmGmIPX98CeBZhjeF7slPAYiQY0GNMmYgl4M95GQVBuHiT27wzrpMfFy-0LocyeAw=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQf589qsfoyHTyC42RblACG6BlPpQSEV58u83DX-tXE1JLkSrw5T2FKhs470wLAqteVUz8BaBR5cLwEy3GWMYe-hFP88t3bjVe_kjYWfLc8rsD6vPQ1sZjCnTDhJJU0YxAcAd0p0QM9sHbhnzlXoom4btoZlHjMLSKrWni-82ZLn77JmRb1up08WEw=w16383",
       "sections": [
         {
           "index": 1,
@@ -3069,7 +3095,7 @@
           "images": [
             {
               "src": "./assets/synced/community-01.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcFeRSTNPshCdIcNHQuahY-YU63Wh0XKIR_P1el_KKRWsAqVtDhnECq1T4SbxmO2xinF18bA9xrQ8-d7OOnK_JdKyjpmNJN61NzoLh5MLYRapDUv56lvzu8SlVhq8hoQ2XneJiwM5cXjCLtaXP2ratLXBc3Ki4wxjXpIknq11KGX2vInlHYDsrIPmgznESV7_eJlKYTLQEN2fSB4kzatFSZ4__EYjv0zLjfQotMbyo=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdDjp-D84eFN18AiDhdKPNGLEsyWFJyH5TqXx5nOJSZjF84o1FHVNPevP-eP6uTPmu_bTFSLAFqe8UKXpioEtkvz1D4TC4g7vflS26TDNygZ5aPMNxWYLlkbWgytJ3xy9pkPX2fuvvnOGnsjwBvBFr3TXJjLOWu-fDdnD5CwPNnHQkqMfczfdV8JakUA8PS_eeFL_Hm2oAHUB6phPjISGc7CtYpLGMdr4vpJdC1DJw=w1280",
               "alt": "Community visual",
               "caption": ""
             }
@@ -3128,19 +3154,19 @@
           "images": [
             {
               "src": "./assets/synced/community-02.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfHd5LkwvuneyXoj9jcTiHxY54-ifbRtBH-d2BOfF0r0CJudSZMdXjn3H9pu9aaKgjz98JNWN0MYrwf9utTqzHrqHF5eDxueORARbKGnOCTdj5W12-kmXwm76u3-rW-7sbxHHw2V9zYpd4dzBuEkVotvZU5funBdC25Lg6zdsTCUaHfXFNYb4OCum5tZFW3egFBNJ7Ub8RUGxcI3QFQNOfbUYN0lGmqfTuwMA=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdazBSXTMpldjCUICFIEsmcazsERurlaSrK7AZ01ZrcdNi_HaZTBWLQHmkzT-T3nd8LcyDAOHoJSu16VlfnNvmk_IFYymx9htCiTZTafKnXL0OIhbn6pc_RzIw-QJrZdEZZHulHz4FhcJGElERIK4-DsqIRxnHbaY9VeyaOkhTuoquedNBMmV8xWdmePFJbBlh2YFsX2h_b-fb-Q5-mOWERz19WUxO6_apGUw=w1280",
               "alt": "Community visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/community-03.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdj8Shs4IXBFx2nuEOqkHcU-d_w6Lyuld1aq-PAXGDzIH6xzoL6JW2oBvuANU-4ybn1-iP3SXx_3gxQJm_bqqujBagKzzX1KTlpjS-Kd2FlFS5pzPYtjO5nXiDkeVbqm_7mIZDMbm36a_5vb16w3CFAaex9Ny4aqXuCmc0swPwKfzilgc2Kr31iOF2u8SZmnNnWSHDqV4pX-bju3QekxqV92ffzrU2BjUX7siHaq0c=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcHdmFeXS6LbDG8kh_w9skeObWTdBvF9LDPvBnVzYPCkTC48dJ1cIUlf7yqWY5KKsSbDT06bDi_9ZoF3J7-LSaGhdHg_w7HcrYdDyCamV3GUV4D_L4BmQwPVqYDnxgEs8CK1I6yqNsELGCwLGZtiOXVuLR3QbhnVAHAQsvoxxAAKcHcJCJ4RST-3uVLLAf5ChVT0pcmD8tYPnXsoZX3mGVM_w0c1PA7FZrJ1N3s3zM=w1280",
               "alt": "Community visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/community-04.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcbiNeSzTKtH-0GVI_8ZESgPriHPCQjmslNeQUwqEA8ptAfRcYow7ua-HaeVZNYXK619BXgh9HpCCuz8XvyE-FPmWh7XLye3L0YM1JkNX7c9T3IeNz1o1VeJOtVQwPxLJKgsWJYM_3FnZIrinrdPLIvboYEvPZ2aMlkwzrWbX-9K3Ktgwqzz28PnuiC=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQc8xwblh5VNjmvzw09xjLJQxH3hsn1aZFxp-Q2NoAh5fqqxdNHChOXeAf7eSvJ6BA_iD9x4iazgbJk1SDgqLZN2ew7e0oaBSdviuBuvF5ZJbpzFSPG6FWjNmv13OAhFo247KfoCjew4upr6RFpHH6Plcnq7eSZfedhQKkN5_awYFsZNCnzL9PpZxX7V=w1280",
               "alt": "Community visual",
               "caption": ""
             }
@@ -3165,13 +3191,13 @@
           "images": [
             {
               "src": "./assets/synced/community-05.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQc5aPfTH27JaLgzwfJofUnM_wrSfbX1wIsvWW05xFZKo7mSoW8O6qVOwfodRQy0Y4KVNDe3GcdklVLHQ9ZajlKY2y41cIipjLIXYs1tB3Fxv45L5QQD_cQ8g4h5gsymoFbnq6Nxf1BboLDa9ewQtkpRT5siRdFo64Q1htHff5zsGMEhZ3mCGegYNTST1kyPC8mJ5mwJ5vGOsqnJbWhWq6U2CXdNmI2qg5v3LIkD=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe5bHGpjW82YsYLSNYGmzHPpVnDwy-7_PaTwvQ5XG11--IFBExK4IMZt3C2VtpWSley5CaOhV8nTFctLUoZvLY2VRiTeSZhjVA9D7UGbT2naEYzBkDowu05k_f-zFNbYx6dqQnvcB5PTmgq7G5t38e6iZdkPOXze79HUi3UcSmtY5kr1vXlJ5mTkNiZy1VdPNswJWLmStcLrN7YDDesAL3X7NnDr_od7JNIkurz=w1280",
               "alt": "Community visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/community-06.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeGuNNok7Ic8OuXu7z4UycUwDwf910u74-HaBLQlatsgFmPthhA8vEA621dZWpsK90fUZ67Vb7Q3E3NK3sYxcdPIbNur2qNXV-KB7yicYkO1qpmGqUdPHLy8qctfi4FBSyydk8grKgo6I3onzkoHSO6Fj9rWA0iTXdTZHcpngqKvqNjpM4yO_08gK0M2_s=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcLkVaICeQi08LGBp-0_QEe8tFFZe2oJuRxpx02YlgL49ctWLN5qgRjnK8Bwp8osdboFdKi9wacXBF88ulkx7gOWY0Lv_8SwvWUVfGvyV_8R1EEhBpcZFBEYzGXiTuEeKrkSmVNkdjHqChWt2Ph7MJ9YJXkjICUKR-oUGSagxGiKaECunkI7vygwU7m55w=w1280",
               "alt": "Community visual",
               "caption": ""
             }
@@ -3254,19 +3280,19 @@
           "images": [
             {
               "src": "./assets/synced/community-07.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcaDfE0ycb-uw5wRcef_PM6hZr9UThAlP1qWcEBSlzzyXMs2Vj8T4FQJVdvUfUSdVX9Q5IfSGeAkxlYIR0gzr-Q1LuC_EUCr9nCiKN3njk7g9JXk3IUOuH_IBbLDFNUicySFWVscraYZnZrY7v-UvPLKUkC2MWPmn2Kuj0-or6SY_8wOXG71ZgEvJ6umV4m6HcR5pIU5yxdmR7Hy5jDAT_UZ_WcBrho3nGHzi2QRvk=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeCdBQgpZHNKmTun4PvJktgDM3MRLbHuDw1JAI1rxCsLveYdMu_elZ66bICdZZxXUEdlplV6DMw8S0YPj-yjGDFlmuY53iR22glf5Lu8QZtyGheWNT5ZU3cbPq-NFd0-mQ9HIkkEyMMjyZuCmZ5ugwQz-95fjEceqnhiZVP64pqTQttvKHhOuXiu_g_gK0R8S09vQcLOQrHSKIQNK2ZKFapISJaCKbz2Kb-epmKYvw=w1280",
               "alt": "Community visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/community-08.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQd8frzg-NnJneEFesbC6PyZ4n3hqmcjlnwpfLwN3ra4oAVflynYMGbDCM6NEluZI1jrwAlC2zXxkeBTSuXX3o0Rm5FPvlrFVdRagqOgRbIaGiABqaHghYfLYa1e-yWuwsO9V2cobvyAq29wIMAemrSmd61juv6ZYOzUMshSEVXLwyxP17P5raDCGdIht252vT2rcZmwmBnvqD93v2xSAHe76R5MDhJt4pBfiNUW=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQf6_HNGGgMmTLJYFl2uMO6YdQByVR5evXiIpkKclL9IXryOU4Pf08E5jUzQ43O9eXl_uVjwmsx-OyjD-FzOesG6Lcg6ZPNT9VeWmoF9ltT79jUyBKhx1VKWKnmOuuSJVUvA0PhI-fst5tKTxRd1gRDroJwNwhlgzIJ5QIqZM9271ItogepXcs1tpEPjlYLWjdPBh583wls0F1e-Pq5Shfh_kuwSexy1Pvm7H5s5=w1280",
               "alt": "Community visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/community-09.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQft6AaJ08ajlfnVJYXp8ouV5xVIqPg_UmN6y2eNXO_7egCnFAn7gVtaP9nMdfsa3RpRx6nXXgc_i3YnjHpL9Vf3juroe1CT4El9qE6i0LyqT_2BEOYzFi6Nzd_H1Gr1K9ncyhPGJX1xtQ3pbcIzC36d-owwvxqgsaw1WGnfWJenupkKFoOE9rKZKnz8U5Fzz-hCd-9DhB8kFTuMkaV5HJdbjOsefSv89WkAq0gsSNk=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQf5Z_ZCVCZpCTrnmEGYFOi7fug_l7mxfbkNqFnVk1zhmM7doKYusBWMhBv1ShIPJc6O4idzzeS2JOVsF_xMn7g9GmXevtmXIJvDwOxBag9qiGyQn7niuJUJP4uTvTvL_uGZb3iqET7E0xnKxm89WTdy2qDQ-Vz-GEfoFLOstPAW-3Z2T6MeFv68Er-_AZD-MraZip83yUhKDeXM73Ywo3KP3NwxtjQnIYXEUBIJYQw=w1280",
               "alt": "Community visual",
               "caption": ""
             }
@@ -3369,55 +3395,55 @@
       "images": [
         {
           "src": "./assets/synced/community-01.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcFeRSTNPshCdIcNHQuahY-YU63Wh0XKIR_P1el_KKRWsAqVtDhnECq1T4SbxmO2xinF18bA9xrQ8-d7OOnK_JdKyjpmNJN61NzoLh5MLYRapDUv56lvzu8SlVhq8hoQ2XneJiwM5cXjCLtaXP2ratLXBc3Ki4wxjXpIknq11KGX2vInlHYDsrIPmgznESV7_eJlKYTLQEN2fSB4kzatFSZ4__EYjv0zLjfQotMbyo=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdDjp-D84eFN18AiDhdKPNGLEsyWFJyH5TqXx5nOJSZjF84o1FHVNPevP-eP6uTPmu_bTFSLAFqe8UKXpioEtkvz1D4TC4g7vflS26TDNygZ5aPMNxWYLlkbWgytJ3xy9pkPX2fuvvnOGnsjwBvBFr3TXJjLOWu-fDdnD5CwPNnHQkqMfczfdV8JakUA8PS_eeFL_Hm2oAHUB6phPjISGc7CtYpLGMdr4vpJdC1DJw=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-02.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfHd5LkwvuneyXoj9jcTiHxY54-ifbRtBH-d2BOfF0r0CJudSZMdXjn3H9pu9aaKgjz98JNWN0MYrwf9utTqzHrqHF5eDxueORARbKGnOCTdj5W12-kmXwm76u3-rW-7sbxHHw2V9zYpd4dzBuEkVotvZU5funBdC25Lg6zdsTCUaHfXFNYb4OCum5tZFW3egFBNJ7Ub8RUGxcI3QFQNOfbUYN0lGmqfTuwMA=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdazBSXTMpldjCUICFIEsmcazsERurlaSrK7AZ01ZrcdNi_HaZTBWLQHmkzT-T3nd8LcyDAOHoJSu16VlfnNvmk_IFYymx9htCiTZTafKnXL0OIhbn6pc_RzIw-QJrZdEZZHulHz4FhcJGElERIK4-DsqIRxnHbaY9VeyaOkhTuoquedNBMmV8xWdmePFJbBlh2YFsX2h_b-fb-Q5-mOWERz19WUxO6_apGUw=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-03.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdj8Shs4IXBFx2nuEOqkHcU-d_w6Lyuld1aq-PAXGDzIH6xzoL6JW2oBvuANU-4ybn1-iP3SXx_3gxQJm_bqqujBagKzzX1KTlpjS-Kd2FlFS5pzPYtjO5nXiDkeVbqm_7mIZDMbm36a_5vb16w3CFAaex9Ny4aqXuCmc0swPwKfzilgc2Kr31iOF2u8SZmnNnWSHDqV4pX-bju3QekxqV92ffzrU2BjUX7siHaq0c=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcHdmFeXS6LbDG8kh_w9skeObWTdBvF9LDPvBnVzYPCkTC48dJ1cIUlf7yqWY5KKsSbDT06bDi_9ZoF3J7-LSaGhdHg_w7HcrYdDyCamV3GUV4D_L4BmQwPVqYDnxgEs8CK1I6yqNsELGCwLGZtiOXVuLR3QbhnVAHAQsvoxxAAKcHcJCJ4RST-3uVLLAf5ChVT0pcmD8tYPnXsoZX3mGVM_w0c1PA7FZrJ1N3s3zM=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-04.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcbiNeSzTKtH-0GVI_8ZESgPriHPCQjmslNeQUwqEA8ptAfRcYow7ua-HaeVZNYXK619BXgh9HpCCuz8XvyE-FPmWh7XLye3L0YM1JkNX7c9T3IeNz1o1VeJOtVQwPxLJKgsWJYM_3FnZIrinrdPLIvboYEvPZ2aMlkwzrWbX-9K3Ktgwqzz28PnuiC=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQc8xwblh5VNjmvzw09xjLJQxH3hsn1aZFxp-Q2NoAh5fqqxdNHChOXeAf7eSvJ6BA_iD9x4iazgbJk1SDgqLZN2ew7e0oaBSdviuBuvF5ZJbpzFSPG6FWjNmv13OAhFo247KfoCjew4upr6RFpHH6Plcnq7eSZfedhQKkN5_awYFsZNCnzL9PpZxX7V=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-05.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQc5aPfTH27JaLgzwfJofUnM_wrSfbX1wIsvWW05xFZKo7mSoW8O6qVOwfodRQy0Y4KVNDe3GcdklVLHQ9ZajlKY2y41cIipjLIXYs1tB3Fxv45L5QQD_cQ8g4h5gsymoFbnq6Nxf1BboLDa9ewQtkpRT5siRdFo64Q1htHff5zsGMEhZ3mCGegYNTST1kyPC8mJ5mwJ5vGOsqnJbWhWq6U2CXdNmI2qg5v3LIkD=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQe5bHGpjW82YsYLSNYGmzHPpVnDwy-7_PaTwvQ5XG11--IFBExK4IMZt3C2VtpWSley5CaOhV8nTFctLUoZvLY2VRiTeSZhjVA9D7UGbT2naEYzBkDowu05k_f-zFNbYx6dqQnvcB5PTmgq7G5t38e6iZdkPOXze79HUi3UcSmtY5kr1vXlJ5mTkNiZy1VdPNswJWLmStcLrN7YDDesAL3X7NnDr_od7JNIkurz=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-06.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeGuNNok7Ic8OuXu7z4UycUwDwf910u74-HaBLQlatsgFmPthhA8vEA621dZWpsK90fUZ67Vb7Q3E3NK3sYxcdPIbNur2qNXV-KB7yicYkO1qpmGqUdPHLy8qctfi4FBSyydk8grKgo6I3onzkoHSO6Fj9rWA0iTXdTZHcpngqKvqNjpM4yO_08gK0M2_s=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcLkVaICeQi08LGBp-0_QEe8tFFZe2oJuRxpx02YlgL49ctWLN5qgRjnK8Bwp8osdboFdKi9wacXBF88ulkx7gOWY0Lv_8SwvWUVfGvyV_8R1EEhBpcZFBEYzGXiTuEeKrkSmVNkdjHqChWt2Ph7MJ9YJXkjICUKR-oUGSagxGiKaECunkI7vygwU7m55w=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-07.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcaDfE0ycb-uw5wRcef_PM6hZr9UThAlP1qWcEBSlzzyXMs2Vj8T4FQJVdvUfUSdVX9Q5IfSGeAkxlYIR0gzr-Q1LuC_EUCr9nCiKN3njk7g9JXk3IUOuH_IBbLDFNUicySFWVscraYZnZrY7v-UvPLKUkC2MWPmn2Kuj0-or6SY_8wOXG71ZgEvJ6umV4m6HcR5pIU5yxdmR7Hy5jDAT_UZ_WcBrho3nGHzi2QRvk=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeCdBQgpZHNKmTun4PvJktgDM3MRLbHuDw1JAI1rxCsLveYdMu_elZ66bICdZZxXUEdlplV6DMw8S0YPj-yjGDFlmuY53iR22glf5Lu8QZtyGheWNT5ZU3cbPq-NFd0-mQ9HIkkEyMMjyZuCmZ5ugwQz-95fjEceqnhiZVP64pqTQttvKHhOuXiu_g_gK0R8S09vQcLOQrHSKIQNK2ZKFapISJaCKbz2Kb-epmKYvw=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-08.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQd8frzg-NnJneEFesbC6PyZ4n3hqmcjlnwpfLwN3ra4oAVflynYMGbDCM6NEluZI1jrwAlC2zXxkeBTSuXX3o0Rm5FPvlrFVdRagqOgRbIaGiABqaHghYfLYa1e-yWuwsO9V2cobvyAq29wIMAemrSmd61juv6ZYOzUMshSEVXLwyxP17P5raDCGdIht252vT2rcZmwmBnvqD93v2xSAHe76R5MDhJt4pBfiNUW=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQf6_HNGGgMmTLJYFl2uMO6YdQByVR5evXiIpkKclL9IXryOU4Pf08E5jUzQ43O9eXl_uVjwmsx-OyjD-FzOesG6Lcg6ZPNT9VeWmoF9ltT79jUyBKhx1VKWKnmOuuSJVUvA0PhI-fst5tKTxRd1gRDroJwNwhlgzIJ5QIqZM9271ItogepXcs1tpEPjlYLWjdPBh583wls0F1e-Pq5Shfh_kuwSexy1Pvm7H5s5=w1280",
           "alt": "Community visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/community-09.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQft6AaJ08ajlfnVJYXp8ouV5xVIqPg_UmN6y2eNXO_7egCnFAn7gVtaP9nMdfsa3RpRx6nXXgc_i3YnjHpL9Vf3juroe1CT4El9qE6i0LyqT_2BEOYzFi6Nzd_H1Gr1K9ncyhPGJX1xtQ3pbcIzC36d-owwvxqgsaw1WGnfWJenupkKFoOE9rKZKnz8U5Fzz-hCd-9DhB8kFTuMkaV5HJdbjOsefSv89WkAq0gsSNk=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQf5Z_ZCVCZpCTrnmEGYFOi7fug_l7mxfbkNqFnVk1zhmM7doKYusBWMhBv1ShIPJc6O4idzzeS2JOVsF_xMn7g9GmXevtmXIJvDwOxBag9qiGyQn7niuJUJP4uTvTvL_uGZb3iqET7E0xnKxm89WTdy2qDQ-Vz-GEfoFLOstPAW-3Z2T6MeFv68Er-_AZD-MraZip83yUhKDeXM73Ywo3KP3NwxtjQnIYXEUBIJYQw=w1280",
           "alt": "Community visual",
           "caption": ""
         }
@@ -3460,7 +3486,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/publications",
       "parentSlug": null,
       "category": "publications",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQcyjS7IqYfvk61UArYGe0ASu5jUf4rE0Co09djeMJR1drvfKxvUNrYz7Oj1K7yRvI3TG9KNpxcumYQO-8yiB0DgoGNr1iD1aEXclYKOUa5v4Ptu_d5EBK8MmeVsShOPN3U63cOwvRN4VMmwIUjbvO7DOBLJEzq_ZPedKcUNgCOGs1KdXAwqop1hPHqNaLA=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfUUZXMWedTqrzOFEDiYDwEhj-3_c9GFx8c6Iv9j2oyHpaWjJgxSikby1akv2SynZXR9FcxNlhKTB2R30iNMEANGuvG-yBpRTNzhO2rapSxiPa9yii9yZUZ6hP6m2trA45RtCNlglLwmfKGmvYGs4yO1etPeZKEKt4fyZl_YCMqMJ5FRG_FBePlSbR3bH0=w16383",
       "sections": [
         {
           "index": 1,
@@ -3919,7 +3945,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/fellow",
       "parentSlug": null,
       "category": "community",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQdBGL636MqH9H2heszWh333B6YpvHgJysH0SXubtLayW7DzFaDbOdJrZhPtAG_kzxzeCriAMf2u6mSyQCQ_x6-WOKOU7wmp3FAnPCvVq71qi_CWA3876OV4fpmnxctMnMgAxp4gXbTCrMm4eY5dPMB729f3U_zRFtoXXYX4d_OKFQAHl5EqTP8eRKVxPRs=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfHofKMx6YN6V7BwnSnNv4Nu44CcgzWZtTjWEVDtC5vYrB1Adc4yg3FOWe_MxcDgi91DHo9nPS1QDtjv7LK5ziAAuUs8izG26t3VVhteB0pKagUJhYfBeenph2YXZp2_ePwWmbMaWJNPHBiMwR9zwV4IDs69mbxi7bH-U7PyJnC53yftjDNSWVrlRt6Cr0=w16383",
       "sections": [
         {
           "index": 1,
@@ -3950,7 +3976,7 @@
           "images": [
             {
               "src": "./assets/synced/fellow-01.png",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQejUo7GHhrtK7frZ8L5PnCZfv59LheIFeppcqWFHimCy8jExZmOdCBPy8ZqloC9MDjX0Mwrt9NBRhLLUoHCAxoSnfqFgl9DpIvy3GPJEM3tX1724p0daibolUuPRfi5WZqrJAw-FTxaJiLVIRQE4uA9pm-WQBsCIrDrp_3kKcyzouU2qcbzicd3c38MhUfuRP7WR0LlISnZEkLumdnoJwd5d0SM7MhRTwfRPJmO=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeWyg1Cs__YkSsObfaJeJzzMRIToaTqkMM_5WDTwU8R6KcRRPgvqoGLTvGZW53NVnRAQZa-ZjE81hMM24wrq3pSg742CQgdp6laMQfKPkdJi69_poZ48644Kqfg1y7etKzRC21OXaGOr2ZxzDb8z5FxnkRA8ViVibBa9IJ2y6Xqq2-pekYjStgxP8kaIlOiR_LlBqcB1vvTLUlfeVsXsXqqpWrFI2JOVUM6zOIE=w1280",
               "alt": "Fellow visual",
               "caption": ""
             }
@@ -4032,7 +4058,7 @@
           "images": [
             {
               "src": "./assets/synced/fellow-02.png",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeBCJ4TaOU2jWCOCJpDuwbP39kNmglgnbwVaDRT0zm8EQrV1hy2jKpAdM6Th-VnIG_AOilKrjyeigOHwQrpWXl1YqupKG6nEzjt0JbGEOoxhIDA3Ar0HkBv4A1AolQTm-mchzSaYSn8jDMc3meAxBPmaxbujRLr_bMFrr6GWNdtDQGzrc-NLJQ4hQTxk75f-Sdpxj3Xe-g_kekd6dBNcS_x9f7vA_1Pmib2tlVmKtM=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcOvTAibnucHQpweVNBtutjf51AnvNJJNJ9X1Zqo4IWl7tvIGQ5u7lKlwTk44A098EigCLSrRTaDBdA9dfwjKeoPL_KD6couEsAOLBFOPnIB5y2Mp68WYaSjbd45il5b3v7d92M7vdVDazVauIzR8qyenhXDDTEaGoUtJVYrSNmeJlA7IbkR5LoC5JFPrczW73VlRX5OOCaKbexgf_8ouEML2Tw8mw6rB5mWm4Z5dE=w1280",
               "alt": "Fellow visual",
               "caption": ""
             }
@@ -4066,13 +4092,13 @@
       "images": [
         {
           "src": "./assets/synced/fellow-01.png",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQejUo7GHhrtK7frZ8L5PnCZfv59LheIFeppcqWFHimCy8jExZmOdCBPy8ZqloC9MDjX0Mwrt9NBRhLLUoHCAxoSnfqFgl9DpIvy3GPJEM3tX1724p0daibolUuPRfi5WZqrJAw-FTxaJiLVIRQE4uA9pm-WQBsCIrDrp_3kKcyzouU2qcbzicd3c38MhUfuRP7WR0LlISnZEkLumdnoJwd5d0SM7MhRTwfRPJmO=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeWyg1Cs__YkSsObfaJeJzzMRIToaTqkMM_5WDTwU8R6KcRRPgvqoGLTvGZW53NVnRAQZa-ZjE81hMM24wrq3pSg742CQgdp6laMQfKPkdJi69_poZ48644Kqfg1y7etKzRC21OXaGOr2ZxzDb8z5FxnkRA8ViVibBa9IJ2y6Xqq2-pekYjStgxP8kaIlOiR_LlBqcB1vvTLUlfeVsXsXqqpWrFI2JOVUM6zOIE=w1280",
           "alt": "Fellow visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/fellow-02.png",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeBCJ4TaOU2jWCOCJpDuwbP39kNmglgnbwVaDRT0zm8EQrV1hy2jKpAdM6Th-VnIG_AOilKrjyeigOHwQrpWXl1YqupKG6nEzjt0JbGEOoxhIDA3Ar0HkBv4A1AolQTm-mchzSaYSn8jDMc3meAxBPmaxbujRLr_bMFrr6GWNdtDQGzrc-NLJQ4hQTxk75f-Sdpxj3Xe-g_kekd6dBNcS_x9f7vA_1Pmib2tlVmKtM=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcOvTAibnucHQpweVNBtutjf51AnvNJJNJ9X1Zqo4IWl7tvIGQ5u7lKlwTk44A098EigCLSrRTaDBdA9dfwjKeoPL_KD6couEsAOLBFOPnIB5y2Mp68WYaSjbd45il5b3v7d92M7vdVDazVauIzR8qyenhXDDTEaGoUtJVYrSNmeJlA7IbkR5LoC5JFPrczW73VlRX5OOCaKbexgf_8ouEML2Tw8mw6rB5mWm4Z5dE=w1280",
           "alt": "Fellow visual",
           "caption": ""
         }
@@ -4129,7 +4155,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/business-ai-technology",
       "parentSlug": null,
       "category": "data-ai",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQdBGL636MqH9H2heszWh333B6YpvHgJysH0SXubtLayW7DzFaDbOdJrZhPtAG_kzxzeCriAMf2u6mSyQCQ_x6-WOKOU7wmp3FAnPCvVq71qi_CWA3876OV4fpmnxctMnMgAxp4gXbTCrMm4eY5dPMB729f3U_zRFtoXXYX4d_OKFQAHl5EqTP8eRKVxPRs=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfHofKMx6YN6V7BwnSnNv4Nu44CcgzWZtTjWEVDtC5vYrB1Adc4yg3FOWe_MxcDgi91DHo9nPS1QDtjv7LK5ziAAuUs8izG26t3VVhteB0pKagUJhYfBeenph2YXZp2_ePwWmbMaWJNPHBiMwR9zwV4IDs69mbxi7bH-U7PyJnC53yftjDNSWVrlRt6Cr0=w16383",
       "sections": [
         {
           "index": 1,
@@ -4898,7 +4924,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/internet-of-things-robotics",
       "parentSlug": null,
       "category": "iot-tech",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQcOkPH9aQnXTLD2WzcIvqNNjErBgojgF9d3Y02E6nuZsTf61GgF0KB6P2VbOy5VZeOnJa-7F7ndFnT67g3qciGOAo4eLad77CMRtd-pYdXoaf_vJ5vJQSZ5oHxPJEDL_DOhhsLvnWu83Z9bLPJ-stAiWV8P68NBgIkfC6BOPgvfIleI3K0kAPYXiDZMUac=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfPOKVoFOGdwnsA3RB2pOWsWz3D9mUhNEwnzMKRtZQi50lsttSbdkBIQCFraoKlZHyPSkNK13aohg3gu8j9s8syucRGVKjDJeSW6GZckMCKXjFkfst5_qOba-CuoFFttKnYrYROBflKS1x2O3D2DNfluAQA_dRl_tkE_z6YrgecmJuBw5QHZpxZYafBRv8=w16383",
       "sections": [
         {
           "index": 1,
@@ -5022,7 +5048,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/public-health-nutrition-dietetics",
       "parentSlug": null,
       "category": "nutrition-health",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQdMxPODKHkdh9FiLkHK4LEIKWUMxLwg_JRUK3DqqSEU5_zEbV9p7BE9qBDV1b5CkXBJYO6Yfz7bg4tRjGhzK9PBHsMNSV6onqSs4QGRbrcfyaDl5fbtO2nFq9ddfag_-2fkZEYZVm8mRIKjxsguCZayFwrMLVuV1r-lLgWh0eoytrHEC9QZk7zhhiusR_E=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfHm-2cvhKDZptsfPMzAO6TipvqEh2Jlxu0UFDnWSbi5KNTQQ1x9KhLU5sP-A7gFMPteFAEyjx39Yup1I6rhSL1w2-l-mxbVglUcCtFgeH4GRUxUrZYX9j5G6tdWH3XsbdIaOO6jPYmXbi7VKyHTxy4M_AAqGdjmVq_ewQNUJtYfwCKeUtbGkS33irag50=w16383",
       "sections": [
         {
           "index": 1,
@@ -5237,7 +5263,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/data-science-business-analytics",
       "parentSlug": null,
       "category": "data-ai",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQdCAlVdRvdl2JvKWYuyVsLK_bqd3H2PKzGIH-VjgiUrzglpWQFauXx1OBcXHyvMTzkm9LEwpPVxwu9dyn3bWouyVvt0KHOG8WNT4yGqLK4OkaHuoAgfZC2v-Pu6fADrzAvcKsU70-C80YULOz2bWyC4XAb2_bBLDh9GaSuzSbBppxCmHB673jenor-860Y=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQcdqh1i7hOSFdUAKCHVP7u7nxOTY7JJVBeIbAwYV0YgVeyt4TzKYvZzjlTiKMRTFtNDH10vw09HCRkQHx9usNbqBfJ6nBT04_FJ4f24U1IgD-SzMD8To66vx69VycTFx22OYTR9vI8lmtN7uHmW4Yz2O6q0ClUFrINnkshT5KO64ZNx5KMZWuE0cypRk84=w16383",
       "sections": [
         {
           "index": 1,
@@ -5686,13 +5712,131 @@
       "pageHash": "2d067f16c100fe84"
     },
     {
+      "slug": "cognitive-neuroscience",
+      "navLabel": "Cognitive & Neuroscience",
+      "title": "Cognitive Science & Neuroscience",
+      "url": "https://sites.google.com/view/lutviabdullah/cognitive-neuroscience",
+      "parentSlug": null,
+      "category": "projects",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQfaI2jkHddK_CcQK0yUYI7EGNxgxS8r7xF_8QAtwoTWBnnopJQZO359Fsx6yf_6Bn9X5F6wPQw2Veyr8pHkkn8QWHJwkPsmrYlaYNakTyhowUHLQ_Jx0Yaqw5vSvNebsLCt6CaWx1AE1nzLid6KBG0HljKDZvU8KdfrIaXryPtu2Wd3cH2-hYA-sfTh=w16383",
+      "sections": [
+        {
+          "index": 1,
+          "headings": [],
+          "paragraphs": [
+            "Welcome to my Cognitive Science & Neuroscience portfolio. This space bridges biomedical and behavioral science with computational modeling to explore how the brain processes information, forms predictions, and shapes cognitive health. It showcases end-to-end projects using R, Python, linear mixed-effects modeling, ERP analysis, and machine learning to examine neural and clinical datasets—from predictive coding and mismatch negativity (MMN) to dementia risk prediction. Each case study turns complex brain and behavioral data into clear, reproducible insights.",
+            "Dementia : Neuroscience x Machine Learning Research",
+            "Single-cutoff cognitive screening looks sufficient on paper, yet it masks early structural decline in patients who still score well. This analysis bridges cross-sectional and longitudinal neuroimaging cohorts—OASIS-1 and OASIS-2—to separate what cognitive test scores capture from what structural MRI actually reveals.",
+            "Act 1 — Challenging the Obvious Assumption (Page 1 | Baseline Age vs. CDR): Start with the variable most people reach for first: age. Across the OASIS-2 cohort (N = 150 subjects; ages 60–96; split by sex), baseline age distributions overlap heavily across Clinical Dementia Rating scores (CDR = 0, 0.5, and 1). Age alone provides weak separation—proving that simple demographic heuristics cannot reliably distinguish impairment severity.",
+            "Act 2 — Separating Signal from Noise Across Cohorts (Page 2 | Feature Distributions): Zoom out to compare unimpaired (CDR = 0) and impaired (CDR > 0) groups side by side in OASIS-1 (cross-sectional) and OASIS-2 (longitudinal). While age and estimated total intracranial volume (eTIV) show substantial overlap in both cohorts, two markers consistently pull the groups apart: Mini-Mental State Examination (MMSE) scores and normalized whole-brain volume (nWBV).",
+            "Act 3 — Exposing the Screening Blind Spot (Pages 3–4 | nWBV vs. MMSE & Longitudinal Trajectories): When nWBV is plotted against MMSE relative to the classic screening cutoff of 24, a critical risk emerges—a large share of Demented and Converted sessions still score MMSE ≥ 24, limiting single-cutoff screening in practice. At the same time, tracking nWBV over years since baseline scan (MR Delay / 365.25; N = 150) reveals the underlying biological divergence: Converted and Demented groups follow visibly steeper linear downward trends in brain volume than Nondemented subjects.",
+            "Act 4 — Stress-Testing Models Without the Shortcut (Pages 5–6 | Out-of-Fold ROC Curves): To measure real predictive power rather than circular reliance on cognitive testing, four classifiers—Decision Tree, GBM, Logistic Regression, and Random Forest—are benchmarked under two feature sets: MRI + demographics only (no MMSE) versus all 7 features (with MMSE). Evaluated via subject-grouped 5-fold cross-validation in OASIS-2 and natively in OASIS-1 (n = 235 unique labeled subjects; ordinal Educ 1–5; in-fold median imputation), the ROC curves tell a consistent cross-cohort story: removing MMSE isolates the genuine structural MRI and demographic signal, while adding MMSE pushes sensitivity sharply higher at low false-positive rates—with the linear and ensemble models generally outperforming a standalone Decision Tree.",
+            "Act 5 — Opening the Black Box (Pages 7–8 | Classification Tree & Variable Importance): Finally, interpretability explains why the models behave this way. A pruned OASIS-2 classification tree (baseline split: 55% unimpaired; 45% impaired) reduces the entire decision rule to one threshold—MMSE ≥ 28—placing the majority of sessions in the upper branch (68% of sessions; 77% unimpaired; 23% impaired) and nearly all lower-scoring sessions in the impaired branch (32% of sessions; 9% unimpaired; 91% impaired). Random Forest variable importance (Mean Decrease in Gini) reinforces that exact hierarchy: MMSE leads (~65), followed by nWBV (~31), eTIV (~27), Age (~21–22), EDUC (~17), SES (~9–10), and Sex_M (~8–9).",
+            "Relying on MMSE alone inflates classification performance while leaving blind spots around impaired and converting individuals who still clear traditional cutoffs. Benchmarking models both with and without cognitive screening scores establishes a more honest baseline—and highlights the value of longitudinal structural MRI markers for catching decline earlier."
+          ],
+          "lists": [],
+          "embeds": [
+            {
+              "type": "drive",
+              "id": "1rzumskIgWjnI2g0ePEX00CWheZo705Ny",
+              "title": "dementia all plots",
+              "rawLabel": "Drive, dementia_all_plots.pdf",
+              "fileType": "pdf",
+              "previewUrl": "https://drive.google.com/file/d/1rzumskIgWjnI2g0ePEX00CWheZo705Ny/preview",
+              "openUrl": "https://drive.google.com/file/d/1rzumskIgWjnI2g0ePEX00CWheZo705Ny/view?usp=sharing",
+              "thumbnailUrl": "https://drive.google.com/thumbnail?id=1rzumskIgWjnI2g0ePEX00CWheZo705Ny&sz=w900",
+              "downloadUrl": "https://drive.google.com/uc?id=1rzumskIgWjnI2g0ePEX00CWheZo705Ny&export=download",
+              "pageSlug": "cognitive-neuroscience",
+              "pageTitle": "Cognitive & Neuroscience"
+            }
+          ],
+          "images": [],
+          "links": []
+        },
+        {
+          "index": 2,
+          "headings": [],
+          "paragraphs": [
+            "Cognitive Neuroscience x Artificial Intelligence & Machine Learning - Work"
+          ],
+          "lists": [],
+          "embeds": [],
+          "images": [],
+          "links": []
+        },
+        {
+          "index": 3,
+          "headings": [],
+          "paragraphs": [],
+          "lists": [],
+          "embeds": [],
+          "images": [],
+          "links": [
+            {
+              "label": "GitHub - lutviabdullah/Neuroscience-Machine-LearningContribute to lutviabdullah/Neuroscience-Machine-Learning development by creating an account on GitHub.",
+              "url": "https://github.com/lutviabdullah/Neuroscience-Machine-Learning",
+              "domain": "github.com",
+              "pageSlug": "cognitive-neuroscience",
+              "pageTitle": "Cognitive & Neuroscience"
+            },
+            {
+              "label": "GitHub - lutviabdullah/Cognitive-Neuroscience: Predictive coding & Auditory Oddball MMN analysis in R: 305k-row EEG simulation (25 subjects; 5,000 trials), baseline correction, ERP difference waves, surprisal-based LMM (lme4; β = -0.75 µV/bit), and ERP CORE-ready pipeline.Predictive coding &amp; Auditory Oddball MMN analysis in R: 305k-row EEG simulation (25 subjects; 5,000 trials), baseline correction, ERP difference waves, surprisal-based LMM (lme4; β = -0.75 µV/b...",
+              "url": "https://github.com/lutviabdullah/Cognitive-Neuroscience",
+              "domain": "github.com",
+              "pageSlug": "cognitive-neuroscience",
+              "pageTitle": "Cognitive & Neuroscience"
+            }
+          ]
+        }
+      ],
+      "embeds": [
+        {
+          "type": "drive",
+          "id": "1rzumskIgWjnI2g0ePEX00CWheZo705Ny",
+          "title": "dementia all plots",
+          "rawLabel": "Drive, dementia_all_plots.pdf",
+          "fileType": "pdf",
+          "previewUrl": "https://drive.google.com/file/d/1rzumskIgWjnI2g0ePEX00CWheZo705Ny/preview",
+          "openUrl": "https://drive.google.com/file/d/1rzumskIgWjnI2g0ePEX00CWheZo705Ny/view?usp=sharing",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1rzumskIgWjnI2g0ePEX00CWheZo705Ny&sz=w900",
+          "downloadUrl": "https://drive.google.com/uc?id=1rzumskIgWjnI2g0ePEX00CWheZo705Ny&export=download",
+          "pageSlug": "cognitive-neuroscience",
+          "pageTitle": "Cognitive & Neuroscience"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "label": "GitHub - lutviabdullah/Neuroscience-Machine-LearningContribute to lutviabdullah/Neuroscience-Machine-Learning development by creating an account on GitHub.",
+          "url": "https://github.com/lutviabdullah/Neuroscience-Machine-Learning",
+          "domain": "github.com",
+          "pageSlug": "cognitive-neuroscience",
+          "pageTitle": "Cognitive & Neuroscience"
+        },
+        {
+          "label": "GitHub - lutviabdullah/Cognitive-Neuroscience: Predictive coding & Auditory Oddball MMN analysis in R: 305k-row EEG simulation (25 subjects; 5,000 trials), baseline correction, ERP difference waves, surprisal-based LMM (lme4; β = -0.75 µV/bit), and ERP CORE-ready pipeline.Predictive coding &amp; Auditory Oddball MMN analysis in R: 305k-row EEG simulation (25 subjects; 5,000 trials), baseline correction, ERP difference waves, surprisal-based LMM (lme4; β = -0.75 µV/b...",
+          "url": "https://github.com/lutviabdullah/Cognitive-Neuroscience",
+          "domain": "github.com",
+          "pageSlug": "cognitive-neuroscience",
+          "pageTitle": "Cognitive & Neuroscience"
+        }
+      ],
+      "stats": {
+        "sections": 3,
+        "embeds": 1,
+        "images": 0,
+        "links": 2
+      },
+      "pageHash": "12898235de444966"
+    },
+    {
       "slug": "project",
       "navLabel": "Project",
       "title": "Project",
       "url": "https://sites.google.com/view/lutviabdullah/project",
       "parentSlug": null,
       "category": "projects",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQc3W8oOqUxEBfSn7WE0x4mU4rOLS2eJVQL_0GEP2Qc0ffr8lWdwx21t3RM7s7Cs38sXgae2xXUf3FYdB9wY5ljpNCu4dJAZF7YeePHQT7zukPakymmKrmGbX8icUa_jLxbKQIxvdshTztd3PFtNPRuwX3sWfPKa0F8EcoyzLgHkQ5sWJjlmB4qYQbGsMuk=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQc-QEqZ8qC4oaKmcW8y8S1U-3RkxhgEUod7HT7XWBrXNTzUMjn8kLX7EeLcZ4rY9i_k9M20MKMtQ2UDg77c15t0RYE1Gc-aWHvRf7S-AB7ytjHkZ4hkDLIRmkUOobG0H9s_8ACY0Est7G5Wa1uZCbn-ZXywqY6Cnn967DA6tr7u6U1PKHNTvY42jZws5BQ=w16383",
       "sections": [
         {
           "index": 1,
@@ -5731,19 +5875,19 @@
           "images": [
             {
               "src": "./assets/synced/project-01.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcfg9sHgGZRM9n-YCoeSWmjakp7Xrnw3RKRqux9UXFoBXUaSeDWHj5jNwhgKRELbsu-MrhhcJHrKeBsbZCJUjqhgrQvjk_fZvBsupMpI5UfoX1asei8osqh3CZhqAwSFYmw5C5ylucwgloBMks-BFy-QDeVIT8t7g4JbbVuOQkHRQFzuJAnXH1PH2gcPPGa9RLxDlL89kc41cqROXL1OHv0h-qi65EHm3YOHktQ81U=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQduGPUzDzb_jNsNPfzedVku_pSyGrCuunTTqZsCIf-1f0i6DbYQV78nAN7YQQ7Dtrl0Ppsg-V1XGGnpiZAGgthbufFmqCdBjPrF5raTvAm6E9No2wgkSsEEac2qM_p98xjikHCGY7ssS-RfvMFj9BQRJmCbgbl1IXVIwglwr3F3gi4t9Zcr3fEqihSyJ2h4vcHzoDs-UmYfdVEm3i15HV7lvfDm1DOVBIijRk74v20=w1280",
               "alt": "Project visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/project-02.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeChqoE2HTleD7qQ6kijrHF2PwW6hSio9UGlBkY3Bsop6uwCizWzhisDm776rFilGZWRofRCF1_6QH7OiU-mya3l6d8nmyVB1stR7aVh151-zagCGCFRO-BxbPIc4uNYMuiS22AdxPrki4Q16Vdfumid-MjKxGHf6yevjVw8E7y4geTYknvsqHSpGNiJzjU8Qsl-knih8FnjCSghct04mG4e6ONQNqkR1lTubSmnvk=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQf-exDcn5mNv92byVD5DiheRdxcU8r60JV4YEbM1D6zg5BAf_mlMBxTbkkNRt-VgsdsyDjYJP1kRYeZ0Gk2mmldjVZvoCuYBiDYQlHBnAmvCzR7t1YEEPu0c9l1LFaP-tQq08W8LX8GOtjAXztu_JFsasb4Z1hP584c_l0Afi-ocUMkonIEdmFG9Xz-b0QJMS4T2-l160ScTYzUWbEp53kHWz_9Kzj1BWbjfO9dPxI=w1280",
               "alt": "Project visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/project-03.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeYHD-zfWblOe_rdquMCbAVUBk7NoQP7uDuh7BuWK_-Hh1MBzuAWT8hsJpN9dOnLWeNZc7d7HjQvqYXSXItQdMjbSFOjU2FZlLYuY8derJo-8xHF-0Vvc0x2FH5b7EwoHBLSpXOTzl41lO3NYsR0CTarECIS934CVo4Gf2-PGmN1v0Bykjfu86AuJ0VTByvgP3OaSLpu8h11VG9G8UIXe1snJohqvmeecsCLAuE=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeH6eT-MqFdQ7dYTqEeRd7TdSuGTxQ513UhLqKGVOa-PLi3HH12SBF4LZWWfCNTSxiqqbGnzamQfv3mk1LdaMMqlaIY6Ia6LS4kmjKw9ESmAQIN9x9jLRkib84OlJA_7AZuvxC5Ecu51yegUvUVNLjVlJepHWQtksWZ-iZjDIsoOfBSM_3xksf_ruz4p61B17XBAmyFSHBL6Z6jeOm_z4gAUjVgOYn3s6ujPf2_=w1280",
               "alt": "Project visual",
               "caption": ""
             }
@@ -5896,13 +6040,13 @@
           "images": [
             {
               "src": "./assets/synced/project-04.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfBPBXi66G7kFJxV5ElKy0QibHTG6Lnzas8iHEhnoGOY9N0Gb527TUgiFj-5i9OpggVJm2gGaibnVFS9vIh1Nu29eLpvCgSzgxz5zLRKkxlkw8Gl50WWXKQDhQuLIO46duOP7e1g2aCUVZL6LmrmytqQ-Mi7pXkXqq8jRPd3cBm0DbvnaJyhMPdEtFSLHVUCvl7mNcoGsSYXWQjRPrXi9QgebLu5LAF0YCO7XPv3FY=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcyB-mjH4zOnIdCMjB7wIq3Z60N_gU3VKgGsmIdS6kFPk9HWahjfQlemNTx1XBC9w2oDKzR8nbC1rniLiL-ZWlEochw51CzryJgzxGal2g6It1BTvuN7GKwa40HHNwQQNuaOVh1eyZz10EzlLc12nmbQcLuE4uiF5PvTR7g4XeNHamqJQqbQfTSd1WOtNmRJON4mmYVwvJfCTgHzoimXzdhmGCzWb0qU2Hj-KmOBZ8=w1280",
               "alt": "Project visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/project-05.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdPlm3FwneRhK1fxv_Fy2UpeaR667RQ4mVCUPcoPT8OdaQhI1jS1F4wcKEiXxXzIY3C20JajIv3kFYLTpYVYm5KXvw7RjiLJ62PVoZqUWoBz2c3HzWiD8M-NamSxKKrrdwu4hh3oefbRorGe1hNIdE1XLErlCXlvqDkYTK0W8TF6iewgq4onPxad6Kdqcp6ZTCmqUinywWj0aHSWPwvbHIg6EX7zq5WGsRjUg=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdCVEaCRRQCF48Q1qb7YHk1UB-9SzoaOt_9LJQO_6Ow9_ays3U7QaDq2NEwoBcsbsUpGJU_jTae4UUdOpxhJindVV-_ik3zR8TuQy1ZF3T2WtlYcffFHyUhP3EOX0SZDc-jicb3tj6uaNlJyY3BdbLl13I72iGCcUPH99QMYoVtDN2_M5FLA5a4Ltm0k_QmeDVdHAOoSTKbeoJtJ_B6ezZ5Eo1LTbdfN91BXg=w1280",
               "alt": "Project visual",
               "caption": ""
             }
@@ -6006,31 +6150,31 @@
       "images": [
         {
           "src": "./assets/synced/project-01.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcfg9sHgGZRM9n-YCoeSWmjakp7Xrnw3RKRqux9UXFoBXUaSeDWHj5jNwhgKRELbsu-MrhhcJHrKeBsbZCJUjqhgrQvjk_fZvBsupMpI5UfoX1asei8osqh3CZhqAwSFYmw5C5ylucwgloBMks-BFy-QDeVIT8t7g4JbbVuOQkHRQFzuJAnXH1PH2gcPPGa9RLxDlL89kc41cqROXL1OHv0h-qi65EHm3YOHktQ81U=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQduGPUzDzb_jNsNPfzedVku_pSyGrCuunTTqZsCIf-1f0i6DbYQV78nAN7YQQ7Dtrl0Ppsg-V1XGGnpiZAGgthbufFmqCdBjPrF5raTvAm6E9No2wgkSsEEac2qM_p98xjikHCGY7ssS-RfvMFj9BQRJmCbgbl1IXVIwglwr3F3gi4t9Zcr3fEqihSyJ2h4vcHzoDs-UmYfdVEm3i15HV7lvfDm1DOVBIijRk74v20=w1280",
           "alt": "Project visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/project-02.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeChqoE2HTleD7qQ6kijrHF2PwW6hSio9UGlBkY3Bsop6uwCizWzhisDm776rFilGZWRofRCF1_6QH7OiU-mya3l6d8nmyVB1stR7aVh151-zagCGCFRO-BxbPIc4uNYMuiS22AdxPrki4Q16Vdfumid-MjKxGHf6yevjVw8E7y4geTYknvsqHSpGNiJzjU8Qsl-knih8FnjCSghct04mG4e6ONQNqkR1lTubSmnvk=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQf-exDcn5mNv92byVD5DiheRdxcU8r60JV4YEbM1D6zg5BAf_mlMBxTbkkNRt-VgsdsyDjYJP1kRYeZ0Gk2mmldjVZvoCuYBiDYQlHBnAmvCzR7t1YEEPu0c9l1LFaP-tQq08W8LX8GOtjAXztu_JFsasb4Z1hP584c_l0Afi-ocUMkonIEdmFG9Xz-b0QJMS4T2-l160ScTYzUWbEp53kHWz_9Kzj1BWbjfO9dPxI=w1280",
           "alt": "Project visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/project-03.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeYHD-zfWblOe_rdquMCbAVUBk7NoQP7uDuh7BuWK_-Hh1MBzuAWT8hsJpN9dOnLWeNZc7d7HjQvqYXSXItQdMjbSFOjU2FZlLYuY8derJo-8xHF-0Vvc0x2FH5b7EwoHBLSpXOTzl41lO3NYsR0CTarECIS934CVo4Gf2-PGmN1v0Bykjfu86AuJ0VTByvgP3OaSLpu8h11VG9G8UIXe1snJohqvmeecsCLAuE=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQeH6eT-MqFdQ7dYTqEeRd7TdSuGTxQ513UhLqKGVOa-PLi3HH12SBF4LZWWfCNTSxiqqbGnzamQfv3mk1LdaMMqlaIY6Ia6LS4kmjKw9ESmAQIN9x9jLRkib84OlJA_7AZuvxC5Ecu51yegUvUVNLjVlJepHWQtksWZ-iZjDIsoOfBSM_3xksf_ruz4p61B17XBAmyFSHBL6Z6jeOm_z4gAUjVgOYn3s6ujPf2_=w1280",
           "alt": "Project visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/project-04.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfBPBXi66G7kFJxV5ElKy0QibHTG6Lnzas8iHEhnoGOY9N0Gb527TUgiFj-5i9OpggVJm2gGaibnVFS9vIh1Nu29eLpvCgSzgxz5zLRKkxlkw8Gl50WWXKQDhQuLIO46duOP7e1g2aCUVZL6LmrmytqQ-Mi7pXkXqq8jRPd3cBm0DbvnaJyhMPdEtFSLHVUCvl7mNcoGsSYXWQjRPrXi9QgebLu5LAF0YCO7XPv3FY=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcyB-mjH4zOnIdCMjB7wIq3Z60N_gU3VKgGsmIdS6kFPk9HWahjfQlemNTx1XBC9w2oDKzR8nbC1rniLiL-ZWlEochw51CzryJgzxGal2g6It1BTvuN7GKwa40HHNwQQNuaOVh1eyZz10EzlLc12nmbQcLuE4uiF5PvTR7g4XeNHamqJQqbQfTSd1WOtNmRJON4mmYVwvJfCTgHzoimXzdhmGCzWb0qU2Hj-KmOBZ8=w1280",
           "alt": "Project visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/project-05.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdPlm3FwneRhK1fxv_Fy2UpeaR667RQ4mVCUPcoPT8OdaQhI1jS1F4wcKEiXxXzIY3C20JajIv3kFYLTpYVYm5KXvw7RjiLJ62PVoZqUWoBz2c3HzWiD8M-NamSxKKrrdwu4hh3oefbRorGe1hNIdE1XLErlCXlvqDkYTK0W8TF6iewgq4onPxad6Kdqcp6ZTCmqUinywWj0aHSWPwvbHIg6EX7zq5WGsRjUg=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQdCVEaCRRQCF48Q1qb7YHk1UB-9SzoaOt_9LJQO_6Ow9_ays3U7QaDq2NEwoBcsbsUpGJU_jTae4UUdOpxhJindVV-_ik3zR8TuQy1ZF3T2WtlYcffFHyUhP3EOX0SZDc-jicb3tj6uaNlJyY3BdbLl13I72iGCcUPH99QMYoVtDN2_M5FLA5a4Ltm0k_QmeDVdHAOoSTKbeoJtJ_B6ezZ5Eo1LTbdfN91BXg=w1280",
           "alt": "Project visual",
           "caption": ""
         }
@@ -6051,7 +6195,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/project/forgiveness-eating",
       "parentSlug": "project",
       "category": "projects",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQcVFZ1GZhiYZTgcouyVqUlqrYppwX_N7G0h2Gh4AZpc2UpxcweJWEq8EQAAjpX_UitRPW0Gw6JJAetKxUyRph1CyYEviLEuXYTP7BICWsTNGisY5CK_VZUXhRSC4hcnx_60Xg-9zhTzZCgf2IDi8ET6-JYRnka7YqfkuGDgz_XECQcdt2Ut_tYT_JyjMTI=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQelOBXUirO7jCtvBnd5QtDZnVGIoW1jCZdrZo4r4hVQzcZJ2HqDYoKXia4d6tBVgN_gYUUmjRCtO7Z_pYtIlBTeyvzxfC89yVOx4v5EzDim1qzzYoR_dqsQaPYGTUQgy6PZWFY7iQoPoQDyRS3mp08zpgU-I4SvikaEs8f_96fAw-W0jM9yM9R7bKk4S60=w16383",
       "sections": [
         {
           "index": 1,
@@ -6307,7 +6451,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/project/pawon-hejo",
       "parentSlug": "project",
       "category": "projects",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQf5kTHa5wF09UHFdyApRDXG5gBmLFRDXvg1E3wzHVTAsI2LOLJnouEac8luD8J6ZHnFIGXALxkelxPBjIST7TAr6FfzeYx3x5OrN1apESdfNrMsEkZWFam4T8hY2GaadogOLXKluer70FwLNFS1qt-3cZYPGvdKClaYsCgXfbGvi---z61Hx4VrzTgdyBg=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQcP2Tg3R3MlWjJZAUug6UyKJkm1L8AmDcJBZj1PvjnQCFbmLr1Mz3qs9mr93ZmU3ATltLnlNu4LHEshRTH6pvUM4TG1w0cOWcIEaP7tLghlu2So7UwrZA0D-lOsOET3BthRoJAF8k1_0yfynPye7XknyNDXK6-Wv7__eoQspD-ZWwHUBQ0GNYDzYN26yYI=w16383",
       "sections": [
         {
           "index": 1,
@@ -6439,7 +6583,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/project/inura-nusara",
       "parentSlug": "project",
       "category": "projects",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQe04oedXzoGf83Hk-Ka7SwG0px9D2AFhw1ljLZD9442oy_24wufFvRnMBAFSXVAhPlkWOmFttDTxeZ1Cra4AtWuZnTcK421gOrQ9tXjO-7WTYkePuLIH_tjc_yNK5ck0xqAWrDmumue7K5xgHDseHO-W3__Uh7SuhpC_hIu0fBE811jj0lKLHzOgIQv=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQdegjzoRTh3k1dEhMmewcGg2IlqyZ-3aRQnYwEIfwIeCY_GUcKfvhawtKUu5P_hb1fOOGQUFa2xBoJh_BbaUx4SgGRhuDkof6G0kghcHuxiKd6OUIi-tI-PFX_sweEomzkG7SeqCdWU6lvmyGVUWwH9WsNv1ILnE-pxrhPPpFMq4sBu-bEA85ybhDVh=w16383",
       "sections": [
         {
           "index": 1,
@@ -6472,19 +6616,19 @@
           "images": [
             {
               "src": "./assets/synced/project-inura-nusara-01.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcuckJ1BYQ8cagOn-QMNju5DtE0zHP3ucpCmnipfWqFibDAezBhPV_n_1vo64iBjNMG0tyhk0jY1zb_NrGS4Q7GFAqY023y7JzcBofP_y7Aekx99aII0XRWB3iZkno59sQu9vS9RaOzLpi2ndks9AWBpeFS9okUjXDkOo7BrzlX75o8cp0xA8bTOLNfJb8=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcSElFR0CD439nhfgvolPjMOUqidz5YPjTY6j5sypLaLckNCpw8_wTFn9DfV95DwKgqXUPJTF1I3cV_rGjLiJ-6vuisU4yTDr-nUfuN_ciWfP9PnOpNPtcDpF4tYuMehUz-xXmWE5PgkO5igkjbF9ELqCCvmvcwzlsuwO1RXEA7UElCVQLhDJfuvtbhJ7E=w1280",
               "alt": "Inura Nusara visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/project-inura-nusara-02.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcVICRWrVkJtjtWxTWMLyoEcPTQz5CCWifJEKdx60RcJhTHUnn_TRLFDeP94Q5R1rDAkx5Pl5LbqB0gzeJvtWrZeMqZ3uzodaoXD-6y9eow6j1VQHhY4Vxx6pWCSfsBLS2R4cwxVNDHmgFy18TpZY3XAv8yC4VJMasCJwk6EwArsokgHe1An2_xGT28e17Dok5arzKGIhm63ANMCQgt0znMsihdFy_R6TJB_w=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfADzS3lqw1apiNAPxigQ80ihU0iEu55EmubUQN9t8R9WdpZ7N313LP5sZ-_Sul2ymkX10i55sWoqy_uzcJ9G8ms_-6Z6Ge8oG9NsGOvxysFBgtRAZDwXxVGYjRJvT6oWQylUKqp2bBwhIJceiZFD-Io4xF7uRzyZ7DCDXcJAKBs3yeUbY7gCXwpCcfEyd9cSe-VjNc_0UdrVBcxYEGlZgqW8BjgxyT5i5D1g=w1280",
               "alt": "Inura Nusara visual",
               "caption": ""
             },
             {
               "src": "./assets/synced/project-inura-nusara-03.jpg",
-              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcPlMpmx7LD2L7F5rQGz6QyvfSUc24WKCo5O9G73lc0NvArJzj53jdm57Z8Z6SHXIAAbiIbnKkidfRVNW975MTBL2XKeIKpSXcawvsFERRM16C7fo1ipGxZave9O5x_kt7VQuGy-SrIa8SYuuUuTi7oUs26M6W3zqpYQr_JscpEBqZYNMv53C3J5YzlwQI=w1280",
+              "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQd3ZxyXsez-WUbw_pJTNkDQgqi1ZaK2pzOmyeHD2zrO3L8A9B503f_8aAzbqq74BdTRSMZOjF9epr8qch9IJX-cqlCuJaEPba7ENIek0kSu9qhl4B_7XgFffQmzrEe1jTbBiyjycjDEw0CyxPtEPfuRePaYrEadQ6od2PQoZ39laW4fCwDiZ70Ul1SOkRg=w1280",
               "alt": "Inura Nusara visual",
               "caption": ""
             }
@@ -6533,19 +6677,19 @@
       "images": [
         {
           "src": "./assets/synced/project-inura-nusara-01.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcuckJ1BYQ8cagOn-QMNju5DtE0zHP3ucpCmnipfWqFibDAezBhPV_n_1vo64iBjNMG0tyhk0jY1zb_NrGS4Q7GFAqY023y7JzcBofP_y7Aekx99aII0XRWB3iZkno59sQu9vS9RaOzLpi2ndks9AWBpeFS9okUjXDkOo7BrzlX75o8cp0xA8bTOLNfJb8=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcSElFR0CD439nhfgvolPjMOUqidz5YPjTY6j5sypLaLckNCpw8_wTFn9DfV95DwKgqXUPJTF1I3cV_rGjLiJ-6vuisU4yTDr-nUfuN_ciWfP9PnOpNPtcDpF4tYuMehUz-xXmWE5PgkO5igkjbF9ELqCCvmvcwzlsuwO1RXEA7UElCVQLhDJfuvtbhJ7E=w1280",
           "alt": "Inura Nusara visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/project-inura-nusara-02.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcVICRWrVkJtjtWxTWMLyoEcPTQz5CCWifJEKdx60RcJhTHUnn_TRLFDeP94Q5R1rDAkx5Pl5LbqB0gzeJvtWrZeMqZ3uzodaoXD-6y9eow6j1VQHhY4Vxx6pWCSfsBLS2R4cwxVNDHmgFy18TpZY3XAv8yC4VJMasCJwk6EwArsokgHe1An2_xGT28e17Dok5arzKGIhm63ANMCQgt0znMsihdFy_R6TJB_w=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQfADzS3lqw1apiNAPxigQ80ihU0iEu55EmubUQN9t8R9WdpZ7N313LP5sZ-_Sul2ymkX10i55sWoqy_uzcJ9G8ms_-6Z6Ge8oG9NsGOvxysFBgtRAZDwXxVGYjRJvT6oWQylUKqp2bBwhIJceiZFD-Io4xF7uRzyZ7DCDXcJAKBs3yeUbY7gCXwpCcfEyd9cSe-VjNc_0UdrVBcxYEGlZgqW8BjgxyT5i5D1g=w1280",
           "alt": "Inura Nusara visual",
           "caption": ""
         },
         {
           "src": "./assets/synced/project-inura-nusara-03.jpg",
-          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQcPlMpmx7LD2L7F5rQGz6QyvfSUc24WKCo5O9G73lc0NvArJzj53jdm57Z8Z6SHXIAAbiIbnKkidfRVNW975MTBL2XKeIKpSXcawvsFERRM16C7fo1ipGxZave9O5x_kt7VQuGy-SrIa8SYuuUuTi7oUs26M6W3zqpYQr_JscpEBqZYNMv53C3J5YzlwQI=w1280",
+          "originalSrc": "https://sites.google.com/sitesv-images-rt/APXyLQd3ZxyXsez-WUbw_pJTNkDQgqi1ZaK2pzOmyeHD2zrO3L8A9B503f_8aAzbqq74BdTRSMZOjF9epr8qch9IJX-cqlCuJaEPba7ENIek0kSu9qhl4B_7XgFffQmzrEe1jTbBiyjycjDEw0CyxPtEPfuRePaYrEadQ6od2PQoZ39laW4fCwDiZ70Ul1SOkRg=w1280",
           "alt": "Inura Nusara visual",
           "caption": ""
         }
@@ -6711,7 +6855,7 @@
       "url": "https://sites.google.com/view/lutviabdullah/project/nutrio-apps",
       "parentSlug": "project",
       "category": "projects",
-      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQc3W8oOqUxEBfSn7WE0x4mU4rOLS2eJVQL_0GEP2Qc0ffr8lWdwx21t3RM7s7Cs38sXgae2xXUf3FYdB9wY5ljpNCu4dJAZF7YeePHQT7zukPakymmKrmGbX8icUa_jLxbKQIxvdshTztd3PFtNPRuwX3sWfPKa0F8EcoyzLgHkQ5sWJjlmB4qYQbGsMuk=w16383",
+      "heroImage": "https://sites.google.com/sitesv-images-rt/APXyLQc-QEqZ8qC4oaKmcW8y8S1U-3RkxhgEUod7HT7XWBrXNTzUMjn8kLX7EeLcZ4rY9i_k9M20MKMtQ2UDg77c15t0RYE1Gc-aWHvRf7S-AB7ytjHkZ4hkDLIRmkUOobG0H9s_8ACY0Est7G5Wa1uZCbn-ZXywqY6Cnn967DA6tr7u6U1PKHNTvY42jZws5BQ=w16383",
       "sections": [
         {
           "index": 1,
