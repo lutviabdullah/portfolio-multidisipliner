@@ -1,5 +1,21 @@
 [
   {
+    "timestamp": "2026-12-25T16:24:42.653Z",
+    "syncHash": "7e458a88c506e509",
+    "totalPages": 19,
+    "totalEmbeds": 100,
+    "totalImages": 43,
+    "changed": true,
+    "summary": "Synced changes: ~2 updated page(s)",
+    "addedPages": [],
+    "updatedPages": [
+      "data-science-business-analytics",
+      "cognitive-neuroscience"
+    ],
+    "removedPages": [],
+    "durationMs": 6515
+  },
+  {
     "timestamp": "2026-12-25T08:49:51.523Z",
     "syncHash": "fcc0f29bd461cae2",
     "totalPages": 19,
@@ -637,18 +653,5 @@
     "updatedPages": [],
     "removedPages": [],
     "durationMs": 8395
-  },
-  {
-    "timestamp": "2026-12-09T06:43:48.260Z",
-    "syncHash": "e7091f604538ef90",
-    "totalPages": 18,
-    "totalEmbeds": 96,
-    "totalImages": 43,
-    "changed": false,
-    "summary": "Up to date — no changes detected on Google Sites",
-    "addedPages": [],
-    "updatedPages": [],
-    "removedPages": [],
-    "durationMs": 3440
   }
 ]
